@@ -239,81 +239,119 @@ function renderAuroraWorld() {
                     </button>
                 </div>
 
-                <!-- Dynamic Clinical Guidance Note (Meaningful Interaction!) -->
+                <!-- Dynamic Clinical Guidance Note -->
                 <div id="aurora-focus-detail" class="mt-4 p-4 rounded-xl bg-white/90 border border-[#D5DFD7] text-xs text-[#2D5A46] leading-relaxed transition-all duration-500">
                     <strong class="font-semibold text-[#1A2E23]">Doctor's Assessment Focus:</strong> Comprehensive evaluation of facial balance, natural tissue contours, and anatomical proportion during your consultation. Care plans emphasize conservative, subtle restoration.
                 </div>
             </div>
 
-            <!-- 4. Clinical Offering: Asymmetric Editorial Index -->
-            <div id="aurora-protocols-section" class="px-6 sm:px-10 py-8 border-t border-[#D5DFD7] bg-[#F8F5EE]">
+            <!-- 4. Clinical Care Philosophy: Medical Restraint & Ethical Framework -->
+            <div class="px-6 sm:px-10 py-10 bg-[#F8F5EE] border-t border-[#D5DFD7]">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-6">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-[#2D5A46] block mb-2">Care Philosophy</span>
+                        <h4 class="font-serif text-2xl sm:text-3xl font-light text-[#1A2E23] leading-tight mb-4">
+                            A Conservative, Anatomical Approach to Aesthetic Medicine.
+                        </h4>
+                        <p class="text-xs sm:text-sm text-[#456353] leading-relaxed mb-4">
+                            We believe aesthetic medicine should be quiet, disciplined, and strictly individual. Rather than chasing ephemeral trends or dramatic interventions, our clinical practice focuses on anatomical integrity, restorative cellular health, and subtle balance.
+                        </p>
+                        <p class="text-xs sm:text-sm text-[#456353] leading-relaxed">
+                            Every patient consultation begins with an unhurried anatomical evaluation. We establish realistic, transparent expectations and recommend care pathways that preserve your natural facial identity.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-6 bg-white p-6 sm:p-7 rounded-2xl border border-[#D5DFD7] shadow-xs">
+                        <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-[#C88A75] block mb-3">CLINICAL ETHICS &amp; PRINCIPLES</span>
+                        <div class="space-y-4 text-xs text-[#456353]">
+                            <div class="pb-3 border-b border-[#E4EDE6]">
+                                <div class="font-semibold text-[#1A2E23] mb-1">Doctor-Led Direct Assessments</div>
+                                <p class="leading-relaxed">All evaluations and procedures are directed by a qualified physician. We do not use sales coordinators or standard treatment packages.</p>
+                            </div>
+                            <div class="pb-3 border-b border-[#E4EDE6]">
+                                <div class="font-semibold text-[#1A2E23] mb-1">Anatomical Conservatism</div>
+                                <p class="leading-relaxed">Prioritizing natural tissue support, skin barrier health, and conservative placement to prevent distortion.</p>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-[#1A2E23] mb-1">Upfront Fee Transparency</div>
+                                <p class="leading-relaxed">Detailed fee schedules provided before any procedure commences. No surprise billings or unnecessary add-ons.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Transparent Assessment Framework: 3-Stage Patient Intake Pathway -->
+            <div id="aurora-protocols-section" class="px-6 sm:px-10 py-8 border-t border-[#D5DFD7] bg-[#E4EDE6]/30">
                 <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#D5DFD7]">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#456353]">Core Treatment Information</span>
-                    <span class="text-[11px] text-[#2D5A46] font-medium">Transparent Procedures · Zero Hidden Add-ons</span>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#456353]">Patient Assessment Framework</span>
+                    <span class="text-[11px] text-[#2D5A46] font-medium">Unhurried 3-Stage Clinical Consultation</span>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[PATHWAY 01]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Facial Rejuvenation &amp; Balance</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Precision anatomical placement addressing subtle volume loss with natural tissue integration.</p>
+                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[STAGE 01]</span>
+                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Clinical Intake &amp; Health Review</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed mb-4">In-depth exploration of health history, lifestyle factors, skin sensitivity profiles, and personal aesthetic objectives.</p>
                         </div>
                         <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Evaluation: Doctor-Led</span>
-                            <span class="font-semibold text-[#2D5A46]">Physician Review</span>
+                            <span class="text-[#456353]">Format: In-Person</span>
+                            <span class="font-semibold text-[#2D5A46]">Dedicated Dialogue</span>
                         </div>
                     </div>
                     <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#C88A75] block mb-2">[PATHWAY 02]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Restorative Skin Health</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Evidence-based clinical treatments designed to strengthen dermal resilience and skin barrier function.</p>
+                            <span class="text-xs font-mono font-bold text-[#C88A75] block mb-2">[STAGE 02]</span>
+                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Anatomical &amp; Tissue Evaluation</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Careful assessment of structural tissue volume, dynamic facial movement, and epidermal barrier resilience.</p>
                         </div>
                         <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Care: Tailored Regimen</span>
-                            <span class="font-semibold text-[#C88A75]">Clinical Peels</span>
+                            <span class="text-[#456353]">Review: Physician-Led</span>
+                            <span class="font-semibold text-[#C88A75]">Clinical Analysis</span>
                         </div>
                     </div>
                     <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[PATHWAY 03]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Preventative Clinical Care</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Evidence-based skin conditioning and physician-guided maintenance formulated for sensitive complexions.</p>
+                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[STAGE 03]</span>
+                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Tailored Care Strategy</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Personalized recommendations outlining proposed treatment intervals, home care routines, and transparent cost schedules.</p>
                         </div>
                         <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Care: Preventative</span>
-                            <span class="font-semibold text-[#2D5A46]">Custom Regimen</span>
+                            <span class="text-[#456353]">Outcome: Written Plan</span>
+                            <span class="font-semibold text-[#2D5A46]">Zero Sales Pressure</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 5. Calming High-Trust Consultation Conversion Section -->
+            <!-- 6. Calming High-Trust Consultation Conversion Section -->
             <div id="aurora-intake-section" class="px-6 sm:px-10 py-8 bg-[#1A2E23] text-[#F8F5EE] flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div>
+                    <span class="text-[9px] uppercase tracking-widest text-[#A3C4B2] font-semibold block mb-1">Velora Signature Design Concept</span>
                     <h5 class="font-serif text-xl sm:text-2xl font-light text-white mb-1">Begin With an Unhurried Assessment</h5>
-                    <p class="text-xs text-[#E4EDE6] opacity-80 max-w-md">Meet directly with a qualified doctor to discuss your skin health, aesthetic goals, and transparent care options in complete discretion.</p>
-                    <div class="flex items-center gap-4 mt-3 text-[10px] text-[#A3C4B2]">
-                        <span>✓ By Prior Appointment</span>
-                        <span>✓ Confidential Intake</span>
-                        <span>✓ Direct Physician Dialogue</span>
+                    <p class="text-xs text-[#E4EDE6] opacity-80 max-w-lg">
+                        Aurora Clinic is a Velora Digital Signature Design Concept created to demonstrate modern, high-trust digital presence for medical and aesthetic practices. To discuss a healthcare web platform for your clinic, contact our studio.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 mt-3 text-[10px] text-[#A3C4B2]">
+                        <span>✓ Bespoke Medical Design</span>
+                        <span>✓ Patient Trust Architecture</span>
+                        <span>✓ Direct Studio Consultation</span>
                     </div>
                 </div>
                 <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
-                    <a href="mailto:ravishnoob123@gmail.com?subject=Aurora%20Clinic%20Consultation%20Enquiry&body=Hello%20Aurora%20Clinic%2C%20I%20would%20like%20to%20request%20a%20consultation." class="tactile-control px-6 py-3 rounded-full bg-[#E4EDE6] text-[#1A2E23] text-xs font-semibold hover:bg-white transition-colors shadow-sm text-center">
-                        Request Intake via Email →
+                    <a href="mailto:ravishnoob123@gmail.com?subject=Velora%20Digital%20Healthcare%20Web%20Design%20Enquiry&body=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20healthcare%20or%20clinic%20website%20project." class="tactile-control px-6 py-3 rounded-full bg-[#E4EDE6] text-[#1A2E23] text-xs font-semibold hover:bg-white transition-colors shadow-sm text-center">
+                        Discuss Clinic Web Project →
                     </a>
-                    <a href="tel:+917303733735" class="tactile-control px-4 py-3 rounded-full border border-[#456353] text-[#E4EDE6] text-xs font-medium hover:bg-[#2D5A46] transition-colors text-center">
+                    <a href="tel:+917303733735" class="tactile-control px-4 py-3 rounded-full border border-[#456353] text-[#E4EDE6] text-xs font-medium hover:bg-[#2D5A46] transition-colors text-center" title="Velora Digital Studio Phone">
                         +91 73037 33735
                     </a>
                 </div>
             </div>
 
-            <!-- 6. Aurora Colophon Bar (Patient-Facing, Clean of Agency Meta-Language) -->
+            <!-- 7. Aurora Colophon Bar -->
             <div class="px-5 sm:px-10 py-3 bg-[#E4EDE6] border-t border-[#D5DFD7] flex items-center justify-between text-[10px] sm:text-[11px] text-[#456353]">
-                <span>Aurora Clinic of Aesthetic Medicine · Physician-Led Consultations · Confidential Patient Care</span>
-                <span class="font-serif italic text-xs text-[#2D5A46]">Established Clinical Practice</span>
+                <span>Aurora Clinic · Signature Design Concept by Velora Digital · Medical &amp; Aesthetic Flagship</span>
+                <span class="font-serif italic text-xs text-[#2D5A46]">Velora Digital Showcase</span>
             </div>
         </div>
     </div>`;
@@ -346,8 +384,9 @@ function renderAaravWorld() {
                 <div class="flex items-center gap-3 sm:gap-6 text-xs text-[#8EADC4] font-mono">
                     <a href="#aarav-typology-section" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">[01] Typologies</a>
                     <a href="#aarav-studies-section" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">[02] Spatial Studies</a>
-                    <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20I%20would%20like%20to%20request%20a%20private%20residential%20dossier." target="_blank" rel="noopener noreferrer" id="aarav-nav-cta" class="tactile-control px-3.5 py-1.5 rounded-none text-xs font-bold font-mono bg-[#D4A853] text-[#0A1320] hover:bg-white transition-colors shadow-xs inline-flex items-center gap-1.5">
-                        Broker WhatsApp &rarr;
+                    <a href="#aarav-journey-section" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">[03] Acquisition Journey</a>
+                    <a href="#aarav-advisory-section" id="aarav-nav-cta" class="tactile-control px-3.5 py-1.5 rounded-none text-xs font-bold font-mono bg-[#D4A853] text-[#0A1320] hover:bg-white transition-colors shadow-xs inline-flex items-center gap-1.5">
+                        Advisory Briefing &rarr;
                     </a>
                     <span class="px-2 py-0.5 text-[9px] uppercase tracking-wider font-bold bg-[#D4A853]/20 text-[#D4A853] border border-[#D4A853]/40">Concept</span>
                 </div>
@@ -386,8 +425,8 @@ function renderAaravWorld() {
 
                         <!-- Action Controls -->
                         <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-                            <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20I%20would%20like%20to%20request%20a%20private%20property%20dossier." target="_blank" rel="noopener noreferrer" id="aarav-primary-cta" class="tactile-control px-6 py-3 rounded-none bg-[#D4A853] text-slate-950 text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors inline-flex items-center gap-2 shadow-sm">
-                                <span>REQUEST PROPERTY DOSSIER</span>
+                            <a href="#aarav-advisory-section" id="aarav-primary-cta" class="tactile-control px-6 py-3 rounded-none bg-[#D4A853] text-slate-950 text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors inline-flex items-center gap-2 shadow-sm">
+                                <span>REQUEST ADVISORY DOSSIER</span>
                                 <span>&rarr;</span>
                             </a>
                             <button type="button" id="aarav-interaction-trigger" class="tactile-control px-5 py-3 rounded-none bg-[#142236] border border-[#223854] text-[#ECE7DF] text-xs font-bold font-mono tracking-wider hover:bg-[#1E3048] transition-colors flex items-center gap-2">
@@ -485,7 +524,7 @@ function renderAaravWorld() {
                 <div id="aarav-study-detail" class="mt-4 p-4 bg-[#142236] border border-[#223854] font-mono">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">
                         <span class="text-[11px] text-[#D4A853] font-bold">ARCHITECTURAL RATIONALE: VOLUMETRIC MASSING</span>
-                        <span class="text-[10px] text-[#8EADC4]">PARAMETRIC RATIO: 1:1.618</span>
+                        <span class="text-[10px] text-[#8EADC4]">STUDY: ENVELOPE DENSITY</span>
                     </div>
                     <p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">
                         The massing composition balances substantial volumetric density with open horizontal air pathways. Triple-height internal light cores draw ambient morning illumination into primary living quarters while mitigating solar thermal gain.
@@ -510,54 +549,92 @@ function renderAaravWorld() {
                         <div>
                             <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 01</span>
                             <h5 class="text-sm font-bold text-white uppercase mb-2">Residential Enclaves</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Refined spatial planning, natural light wells, and monolithic exterior architectural geometry.</p>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Refined spatial planning, central light courtyards, and monolithic exterior architectural geometry.</p>
                         </div>
                         <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
                             <span>STATUS: VETTED</span>
-                            <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20please%20send%20the%20dossier%20for%20Typology%2001%20Residential%20Enclaves." target="_blank" rel="noopener noreferrer" class="text-[#D4A853] hover:text-white transition-colors">REQUEST DOSSIER &rarr;</a>
+                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
                         </div>
                     </div>
                     <div class="p-5 bg-[#142236] border border-[#223854] flex flex-col justify-between">
                         <div>
                             <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 02</span>
                             <h5 class="text-sm font-bold text-white uppercase mb-2">Terrace Residences</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Panoramic elevated residences with generous outdoor living spaces and expansive architectural views.</p>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Elevated panoramic residences with deep sheltered loggias, floor-to-ceiling thermal glazing, and expansive sightlines.</p>
                         </div>
                         <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
                             <span>STATUS: VETTED</span>
-                            <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20please%20send%20the%20dossier%20for%20Typology%2002%20Terrace%20Residences." target="_blank" rel="noopener noreferrer" class="text-[#D4A853] hover:text-white transition-colors">REQUEST DOSSIER &rarr;</a>
+                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
                         </div>
                     </div>
                     <div class="p-5 bg-[#142236] border border-[#223854] flex flex-col justify-between">
                         <div>
                             <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 03</span>
                             <h5 class="text-sm font-bold text-white uppercase mb-2">Perimeter Grounds</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Substantial perimeter landscaping, acoustic privacy buffers, and dedicated private resident access.</p>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Substantial perimeter landscaping, acoustic privacy buffers, and dedicated private resident vehicular access.</p>
                         </div>
                         <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
                             <span>STATUS: VETTED</span>
-                            <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20please%20send%20the%20dossier%20for%20Typology%2003%20Perimeter%20Grounds." target="_blank" rel="noopener noreferrer" class="text-[#D4A853] hover:text-white transition-colors">REQUEST DOSSIER &rarr;</a>
+                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 5. Serious Acquisition Advisory Conversion Panel -->
-            <div class="px-6 sm:px-10 py-8 bg-[#142236] border-t border-[#1E3048] flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div>
-                    <h5 class="font-sans text-lg sm:text-xl font-black text-white uppercase tracking-wider mb-1">INITIATE PRIVATE ACQUISITION CONSULTATION</h5>
-                    <p class="text-xs text-[#8EADC4] font-mono max-w-lg">Direct broker consultation with verified architectural floor plans, developer pricing structures, and RERA title documentation.</p>
+            <!-- 5. The Acquisition Journey: 4-Step Advisory Protocol -->
+            <div id="aarav-journey-section" class="px-6 sm:px-10 py-10 bg-[#0E1A2C] border-t border-[#1E3048] font-mono">
+                <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#1E3048]">
+                    <span class="text-[10px] uppercase tracking-widest text-[#D4A853]">The Acquisition Journey</span>
+                    <span class="text-[10px] text-[#8EADC4]">Four-Stage Due Diligence Protocol</span>
                 </div>
-                <a href="https://wa.me/917303733735?text=Hello%20Aarav%20Properties%2C%20I%20would%20like%20to%20initiate%20a%20private%20acquisition%20consultation." target="_blank" rel="noopener noreferrer" class="tactile-control shrink-0 px-6 py-3 rounded-none bg-[#D4A853] text-[#0A1320] text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors shadow-sm inline-flex items-center gap-2">
-                    <span>DIRECT BROKER WHATSAPP</span>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="p-4 bg-[#142236] border border-[#223854]">
+                        <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 01</span>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Spatial &amp; Programmatic Brief</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Establishing spatial footprint requirements, light orientation preferences, and geographical parameters.</p>
+                    </div>
+                    <div class="p-4 bg-[#142236] border border-[#223854]">
+                        <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 02</span>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Title &amp; Legal Diligence</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Independent verification of RERA registration, developer mandates, encumbrance certificates, and conveyance history.</p>
+                    </div>
+                    <div class="p-4 bg-[#142236] border border-[#223854]">
+                        <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 03</span>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Private On-Site Inspection</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Accompanied spatial walkthrough, daylight validation, perimeter noise assessment, and finish specification audit.</p>
+                    </div>
+                    <div class="p-4 bg-[#142236] border border-[#223854]">
+                        <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 04</span>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Advisory Mandate &amp; Closing</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Commercial negotiation structuring, escrow coordination, and formal ownership conveyance management.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Serious Acquisition Advisory Conversion Panel -->
+            <div id="aarav-advisory-section" class="px-6 sm:px-10 py-8 bg-[#142236] border-t border-[#1E3048] flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div>
+                    <span class="text-[9px] uppercase font-mono tracking-widest text-[#D4A853] block mb-1">VELORA SIGNATURE DESIGN CONCEPT</span>
+                    <h5 class="font-sans text-lg sm:text-xl font-black text-white uppercase tracking-wider mb-1">INITIATE PRIVATE ACQUISITION ADVISORY</h5>
+                    <p class="text-xs text-[#8EADC4] font-mono max-w-lg">
+                        Aarav Properties is a high-value real estate web platform concept engineered by Velora Digital to demonstrate bespoke digital platforms for prime developers and residential advisories.
+                    </p>
+                    <div class="flex items-center gap-4 mt-3 text-[10px] font-mono text-[#8EADC4]">
+                        <span>[BESPOKE REAL ESTATE PLATFORMS]</span>
+                        <span>[DIRECT STUDIO DIALOGUE]</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20real%20estate%20web%20platform%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control shrink-0 px-6 py-3 rounded-none bg-[#D4A853] text-[#0A1320] text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors shadow-sm inline-flex items-center gap-2">
+                    <span>DISCUSS REAL ESTATE PLATFORM</span>
                     <span>&rarr;</span>
                 </a>
             </div>
 
-            <!-- 6. Aarav Bottom Colophon -->
+            <!-- 7. Aarav Bottom Colophon -->
             <div class="px-5 sm:px-10 py-3 bg-[#070C14] border-t border-[#1E3048] flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#8EADC4]">
-                <span>Aarav Properties · Prime Residential Advisory · Licensed Brokerage Mandate</span>
-                <span class="text-[#D4A853] font-bold">AARAV · PRIVATE CLIENTS</span>
+                <span>Aarav Properties · Signature Design Concept by Velora Digital · Prime Residential Web Advisory</span>
+                <span class="text-[#D4A853] font-bold">VELORA DIGITAL SHOWCASE</span>
             </div>
         </div>
     </div>`;
@@ -579,10 +656,11 @@ function renderSpiceWorld() {
                     <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold hidden sm:inline-block">· REGIONAL CULINARY ATELIER</span>
                 </div>
                 <div class="flex items-center gap-3 sm:gap-6 text-xs text-[#DFBEB4] font-medium">
-                    <a href="#spice-menu-section" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">The Hearth</a>
-                    <a href="#spice-tasting-section" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">Tasting Sequences</a>
-                    <a href="https://wa.me/917303733735?text=Hello%20The%20Spice%20Room%2C%20I%20would%20like%20to%20request%20a%20table%20reservation." target="_blank" rel="noopener noreferrer" id="spice-nav-cta" class="tactile-control px-4 py-1.5 rounded-full text-xs font-semibold bg-[#C24628] text-white hover:bg-[#D95332] transition-colors shadow-xs inline-flex items-center gap-1">
-                        Reserve Table &rarr;
+                    <a href="#spice-hearth-section" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">The Hearth</a>
+                    <a href="#spice-tasting-section" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">Tasting Sequence</a>
+                    <a href="#spice-menu-section" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">Highlights</a>
+                    <a href="#spice-reservation-section" id="spice-nav-cta" class="tactile-control px-4 py-1.5 rounded-full text-xs font-semibold bg-[#C24628] text-white hover:bg-[#D95332] transition-colors shadow-xs inline-flex items-center gap-1">
+                        Reserve Seating &rarr;
                     </a>
                     <span class="px-2.5 py-0.5 rounded-full text-[9px] uppercase tracking-wider font-semibold bg-[#C24628]/25 text-[#E59124] border border-[#C24628]/40">Concept</span>
                 </div>
@@ -622,8 +700,8 @@ function renderSpiceWorld() {
 
                         <!-- Dual CTAs -->
                         <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-                            <a href="https://wa.me/917303733735?text=Hello%20The%20Spice%20Room%2C%20I%20would%20like%20to%20reserve%20an%20evening%20dinner%20seating." target="_blank" rel="noopener noreferrer" id="spice-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold tracking-wider hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-2">
-                                <span>Reserve Dinner Seating</span>
+                            <a href="#spice-reservation-section" id="spice-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold tracking-wider hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-2">
+                                <span>Inquire for Evening Dining</span>
                                 <span>&rarr;</span>
                             </a>
                             <button type="button" id="spice-interaction-trigger" class="tactile-control px-5 py-3 rounded-full bg-[#360C17] border border-[#521624] text-[#E59124] text-xs font-semibold tracking-wider hover:bg-[#521624] transition-colors flex items-center gap-2">
@@ -635,7 +713,7 @@ function renderSpiceWorld() {
                         <!-- Dining Details Strip -->
                         <div class="flex items-center gap-4 sm:gap-6 pt-2 border-t border-[#521624] text-[10px] sm:text-[11px] text-[#DFBEB4]">
                             <span>Evening Dinner Service</span>
-                            <span>Valet &amp; Guest Parking</span>
+                            <span>Intimate Dining Salons</span>
                             <span class="hidden sm:inline">Advance Reservations Recommended</span>
                         </div>
                     </div>
@@ -673,8 +751,43 @@ function renderSpiceWorld() {
                 </div>
             </div>
 
-            <!-- 3. Interactive Tasting Sequence Journey -->
-            <div id="spice-tasting-section" class="px-6 sm:px-10 py-6 bg-[#1C060C] border-t border-[#521624] relative z-10">
+            <!-- 3. The Hearth Atmosphere & Sensory Radiance -->
+            <div id="spice-hearth-section" class="px-6 sm:px-10 py-10 bg-[#1C060C] border-t border-[#521624]">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-6">
+                        <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold block mb-2">The Hearth Philosophy</span>
+                        <h4 class="font-serif text-2xl sm:text-3xl font-normal text-white leading-tight mb-4">
+                            Cooking by Fire, Iron &amp; Slow-Tempered Spices.
+                        </h4>
+                        <p class="text-xs sm:text-sm text-[#DFBEB4] leading-relaxed mb-4">
+                            Centred around an open wood-fired hearth and seasoned iron cookware, our kitchen celebrates the ancient culinary balance of intense direct flame and patient ember simmering.
+                        </p>
+                        <p class="text-xs sm:text-sm text-[#DFBEB4] leading-relaxed">
+                            We work exclusively with seasonal harvests, cold-pressed oils, and heritage spices pounded in stone mortars just moments before cooking. Each evening tasting journey is paced to guide guests through evolving aromas of smoke, earth, and floral warmth.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-6 bg-[#260810] p-6 sm:p-7 rounded-2xl border border-[#521624]">
+                        <span class="text-[10px] uppercase font-mono tracking-widest text-[#E59124] block mb-3">CULINARY PILLARS</span>
+                        <div class="space-y-4 text-xs text-[#DFBEB4]">
+                            <div class="pb-3 border-b border-[#521624]/60">
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Direct Wood Charcoal Hearth</div>
+                                <p class="leading-relaxed">High-heat cast iron searing to caramelize natural sugars without sacrificing freshness.</p>
+                            </div>
+                            <div class="pb-3 border-b border-[#521624]/60">
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Slow Heavy-Copper Simmering</div>
+                                <p class="leading-relaxed">Gentle low-ember simmering allowing whole spices to release essential oils over hours.</p>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Stone-Pounded Tempering</div>
+                                <p class="leading-relaxed">Freshly toasted cumin, mustard seed, and aromatics bloomed in small batches for peak vibrance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Interactive Tasting Sequence Journey -->
+            <div id="spice-tasting-section" class="px-6 sm:px-10 py-6 bg-[#22070E] border-t border-[#521624] relative z-10">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
                     <div>
                         <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block">Sensory Tasting Sequence</span>
@@ -721,8 +834,8 @@ function renderSpiceWorld() {
                 </div>
             </div>
 
-            <!-- 4. Culinary Atelier Menu -->
-            <div id="spice-menu-section" class="px-6 sm:px-10 py-8 border-t border-[#521624] bg-[#22070E]">
+            <!-- 5. Culinary Atelier Highlights Menu -->
+            <div id="spice-menu-section" class="px-6 sm:px-10 py-8 border-t border-[#521624] bg-[#1C060C]">
                 <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#521624]">
                     <span class="text-[10px] font-bold uppercase tracking-widest text-[#E59124]">Regional Culinary Highlights</span>
                     <span class="text-[11px] text-[#DFBEB4]">Authentic Heritage Cooking</span>
@@ -762,28 +875,49 @@ function renderSpiceWorld() {
                 </div>
             </div>
 
-            <!-- 5. Table Reservation Conversion & Maps Route -->
-            <div class="px-6 sm:px-10 py-8 bg-[#360C17] border-t border-[#521624] flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div>
-                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-1">Reserve Your Evening at The Hearth</h5>
-                    <p class="text-xs text-[#DFBEB4] max-w-md">Intimate evening dinner seatings. Dedicated guest parking on arrival. Direct Google Maps navigation.</p>
+            <!-- 6. Private Dining & Salons Note -->
+            <div class="px-6 sm:px-10 py-6 bg-[#22070E] border-t border-[#521624]">
+                <div class="p-5 rounded-xl bg-[#2D0913] border border-[#521624] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">Private Dining &amp; Intimate Salons</span>
+                        <h6 class="font-serif text-base text-[#FAF2EA] mb-1">Curated Gatherings for up to 14 Guests</h6>
+                        <p class="text-xs text-[#DFBEB4]">Dedicated private hearth service, bespoke seasonal tasting flights, and personalized pairings.</p>
+                    </div>
+                    <div class="text-xs font-mono text-[#E59124] shrink-0">
+                        [ADVANCE RESERVATION REQUIRED]
+                    </div>
                 </div>
-                <div class="flex items-center gap-3">
-                    <a href="https://wa.me/917303733735?text=Hello%20The%20Spice%20Room%2C%20I%20would%20like%20to%20reserve%20an%20evening%20dinner%20seating." target="_blank" rel="noopener noreferrer" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-1.5">
-                        <span>Reserve Dinner Seating</span>
+            </div>
+
+            <!-- 7. Table Reservation Conversion & Honest Concept Framing -->
+            <div id="spice-reservation-section" class="px-6 sm:px-10 py-8 bg-[#360C17] border-t border-[#521624] flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div>
+                    <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">Velora Signature Design Concept</span>
+                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-1">Experience Atmospheric Hospitality Digital Design</h5>
+                    <p class="text-xs text-[#DFBEB4] max-w-lg">
+                        The Spice Room is a culinary web concept crafted by Velora Digital demonstrating atmospheric, high-conversion digital experiences for fine dining and boutique restaurants.
+                    </p>
+                    <div class="flex items-center gap-4 mt-3 text-[10px] text-[#DFBEB4]">
+                        <span>✓ Sensory Digital Architecture</span>
+                        <span>✓ Frictionless Reservation Flows</span>
+                        <span>✓ Direct Studio Consultation</span>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+                    <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20hospitality%20website%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-1.5 text-center">
+                        <span>Discuss Hospitality Web Design</span>
                         <span>&rarr;</span>
                     </a>
-                    <a href="https://maps.google.com/?q=Velora+Digital+Studio" target="_blank" rel="noopener noreferrer" class="tactile-control px-4 py-3 rounded-full bg-[#260810] border border-[#521624] text-[#E59124] text-xs font-semibold hover:bg-[#521624] transition-colors inline-flex items-center gap-1.5">
-                        <span>Map Route</span>
-                        <span>&#8599;</span>
+                    <a href="tel:+917303733735" class="tactile-control px-4 py-3 rounded-full border border-[#521624] text-[#FAF2EA] text-xs font-medium hover:bg-[#22070E] transition-colors text-center" title="Velora Digital Studio Phone">
+                        +91 73037 33735
                     </a>
                 </div>
             </div>
 
-            <!-- 6. Spice Bottom Colophon -->
+            <!-- 8. Spice Bottom Colophon -->
             <div class="px-5 sm:px-10 py-3 bg-[#1C060C] border-t border-[#521624] flex items-center justify-between text-[10px] sm:text-[11px] text-[#A67E75]">
-                <span>The Spice Room · Regional Culinary Atelier · Wood-Fired Hearth &amp; Evening Dining</span>
-                <span class="text-[#E59124] font-bold">SPICE ROOM · EVENING SERVICE</span>
+                <span>The Spice Room · Signature Design Concept by Velora Digital · Hospitality Digital Atelier</span>
+                <span class="text-[#E59124] font-bold">VELORA DIGITAL SHOWCASE</span>
             </div>
         </div>
     </div>`;
@@ -1778,19 +1912,19 @@ function renderModernExperience(currentPath) {
                         const detailData = {
                             harmonization: {
                                 title: 'CLINICAL EVALUATION: FACIAL ARCHITECTURE & SYMMETRY',
-                                time: '45-MIN IN-PERSON ASSESSMENT',
+                                time: 'IN-PERSON PHYSICIAN ASSESSMENT',
                                 desc: 'Our physician evaluates anatomical landmarks, soft-tissue volume distribution, and natural expression dynamics. Treatment pathways prioritize balance over augmentation to preserve individual character.',
-                                points: ['· High-Resolution Multi-Angle Photography', '· Structural Volume Assessment', '· Non-Surgical Treatment Planning']
+                                points: ['· Multi-Angle Anatomical Review', '· Structural Volume Assessment', '· Conservative Treatment Planning']
                             },
                             restoration: {
                                 title: 'CLINICAL EVALUATION: DERMAL HEALTH & BARRIER RENEWAL',
-                                time: '40-MIN DIAGNOSTIC PROTOCOL',
+                                time: 'DIAGNOSTIC PROTOCOL',
                                 desc: 'Assessment of skin barrier integrity, vascular reactivity, and tissue resilience. Targeted clinical formulations and micro-treatments formulated to restore lipid envelope stability.',
-                                points: ['· Epidermal Moisture & Lipid Analysis', '· Targeted Collagen Support Pathways', '· Gentle Low-Inflammation Formulations']
+                                points: ['· Epidermal Moisture Analysis', '· Targeted Collagen Support Pathways', '· Low-Inflammation Formulations']
                             },
                             preservation: {
                                 title: 'CLINICAL EVALUATION: PREVENTATIVE SKIN MAINTENANCE',
-                                time: '30-MIN REVIEW & MAPPING',
+                                time: 'LONGITUDINAL REVIEW',
                                 desc: 'Longitudinal skin preservation designed around environmental defense and cellular turnover cadence. Proactive regimens maintain vitality without disruptive downtime.',
                                 points: ['· Seasonal Regimen Adjustments', '· Photoprotective Defense Protocols', '· Unhurried Longitudinal Care']
                             }
@@ -1857,25 +1991,25 @@ function renderModernExperience(currentPath) {
                         const studyData = {
                             elevation: {
                                 title: 'ARCHITECTURAL RATIONALE: VOLUMETRIC MASSING',
-                                ratio: 'PARAMETRIC RATIO: 1:1.618',
+                                ratio: 'STUDY: ENVELOPE DENSITY',
                                 desc: 'The massing composition balances substantial volumetric density with open horizontal air pathways. Triple-height internal light cores draw ambient morning illumination into primary living quarters while mitigating solar thermal gain.',
                                 points: ['· Verified RERA Title Verification', '· Engineered Acoustic Attenuation', '· Private Parking Footprint']
                             },
                             plan: {
                                 title: 'ARCHITECTURAL RATIONALE: STRUCTURAL ELEVATION',
-                                ratio: 'VERTICAL CLEARANCE: 3.65M',
+                                ratio: 'STUDY: VERTICAL CLEARANCES',
                                 desc: 'Structural floor-to-ceiling heights engineered for superior thermal buoyancy and sightline breadth. Reinforced structural spans eliminate internal column interruptions across primary entertainment salons.',
                                 points: ['· Uninterrupted Spatial Spans', '· Dual-Aspect Balcony Slabs', '· Integrated Service Shafts']
                             },
                             materials: {
                                 title: 'ARCHITECTURAL RATIONALE: SOLAR & SITE ORIENTATION',
-                                ratio: 'SOLAR EXPOSURE: DUAL-FACADE',
+                                ratio: 'STUDY: DIURNAL SHADING',
                                 desc: 'Carefully engineered deep window reveals and architectural overhangs shade glass expanses during peak summer sun angles while capturing lower winter rays for natural passive warmth.',
                                 points: ['· Low-E Insulated Glazing', '· Micro-Climate Air Cavities', '· Ambient Shading Fins']
                             },
                             connectivity: {
                                 title: 'ARCHITECTURAL RATIONALE: PERIMETER & ACCESS GROUNDS',
-                                ratio: 'BUFFER DEPTH: 14.5M',
+                                ratio: 'STUDY: ACOUSTIC BUFFERS',
                                 desc: 'Private resident security gatehouses and dedicated private subterranean ramps decouple residential circulation from perimeter roads, ensuring complete acoustic and visual privacy.',
                                 points: ['· Dedicated Private Gatehouse', '· Landscaped Acoustic Berms', '· Secure Private Deliveries']
                             }
