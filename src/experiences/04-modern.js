@@ -109,11 +109,11 @@ function renderAuroraWorld() {
                     <span class="text-[10px] uppercase tracking-widest text-[#2D5A46] font-semibold hidden sm:inline-block">· Clinic of Aesthetic Medicine</span>
                 </div>
                 <div class="flex items-center gap-2.5 sm:gap-4 lg:gap-6 text-xs text-[#456353] font-medium">
-                    <a href="#aurora-philosophy" class="hidden md:inline-block hover:text-[#1A2E23] transition-colors">Philosophy</a>
-                    <a href="#aurora-protocols-section" class="hidden sm:inline-block hover:text-[#1A2E23] transition-colors">Care Areas</a>
-                    <a href="#aurora-intake-section" class="hidden lg:inline-block hover:text-[#1A2E23] transition-colors">Consultation</a>
-                    <a href="#aurora-intake-section" id="aurora-nav-cta" class="tactile-control px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#2D5A46] text-[#F8F5EE] hover:bg-[#1B3B2B] transition-colors shadow-xs">
-                        Book Consultation
+                    <a href="#aurora-philosophy-essay" class="hidden md:inline-block hover:text-[#1A2E23] transition-colors">Philosophy</a>
+                    <a href="#aurora-directory" class="hidden sm:inline-block hover:text-[#1A2E23] transition-colors">Care Areas</a>
+                    <a href="#aurora-consultation-ux" class="hidden lg:inline-block hover:text-[#1A2E23] transition-colors">Consultation Flow</a>
+                    <a href="#aurora-intake-demo" id="aurora-nav-cta" class="tactile-control px-3.5 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold bg-[#2D5A46] text-[#F8F5EE] hover:bg-[#1B3B2B] transition-colors shadow-xs">
+                        Sample Intake Flow
                     </a>
                     <span class="px-2.5 py-0.5 rounded-full text-[9px] uppercase tracking-wider font-semibold bg-[#2D5A46]/10 text-[#2D5A46] border border-[#2D5A46]/20">Concept</span>
                 </div>
@@ -167,180 +167,252 @@ function renderAuroraWorld() {
                 <div class="relative z-10 max-w-2xl">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E4EDE6] text-[#2D5A46] text-[10px] font-semibold tracking-wider uppercase mb-4 sm:mb-5 border border-[#C8DACF]">
                         <span class="w-1.5 h-1.5 rounded-full bg-[#2D5A46] animate-pulse"></span>
-                        <span>Signature Design Concept · Aesthetic Medicine</span>
+                        <span>Signature Website Concept · Sample Care Content</span>
                     </div>
 
                     <h3 class="font-serif text-3xl sm:text-5xl font-light tracking-tight text-[#1A2E23] leading-[1.12] max-w-xl mb-4 sm:mb-6">
-                        Restoring Natural Harmony Through Medical Precision &amp; Unhurried Care.
+                        Calm, Considered Digital Experiences for Aesthetic &amp; Restorative Practices.
                     </h3>
 
                     <p class="text-xs sm:text-base text-[#456353] font-normal leading-relaxed max-w-lg mb-6 sm:mb-8">
-                        Doctor-led aesthetic assessments and restorative skin health protocols. Unhurried personal evaluations, transparent treatment guidance, and customized care designed for natural anatomical balance.
+                        A Velora signature website concept demonstrating how aesthetic practices build patient confidence through editorial clarity, anatomical restraint, and transparent treatment guidance.
                     </p>
 
                     <!-- Dual Action CTAs -->
                     <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-                        <a href="#aurora-intake-section" id="aurora-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#2D5A46] text-[#F8F5EE] text-xs font-semibold tracking-wider hover:bg-[#1B3B2B] transition-colors shadow-sm flex items-center gap-2">
-                            <span>Request Consultation Intake</span>
+                        <a href="#aurora-philosophy-essay" id="aurora-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#2D5A46] text-[#F8F5EE] text-xs font-semibold tracking-wider hover:bg-[#1B3B2B] transition-colors shadow-sm flex items-center gap-2">
+                            <span>Explore Care Philosophy</span>
+                            <span>↓</span>
+                        </a>
+                        <a href="mailto:ravishnoob123@gmail.com?subject=Velora%20Digital%20Healthcare%20Web%20Design%20Enquiry&body=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20healthcare%20or%20clinic%20website%20project." class="tactile-control px-5 py-3 rounded-full bg-white border border-[#D5DFD7] text-[#2D5A46] text-xs font-semibold tracking-wider hover:bg-[#E4EDE6] transition-colors flex items-center gap-2">
+                            <span>Discuss Clinic Web Design</span>
                             <span>→</span>
                         </a>
-                        <button type="button" id="aurora-interaction-trigger" class="tactile-control px-5 py-3 rounded-full bg-white border border-[#D5DFD7] text-[#2D5A46] text-xs font-semibold tracking-wider hover:bg-[#E4EDE6] transition-colors flex items-center gap-2">
-                            <span class="btn-label">Explore Clinical Focus Areas</span>
-                            <span class="interaction-arrow inline-block transition-transform duration-300">↓</span>
-                        </button>
                     </div>
 
-                    <!-- Trust Strip (Patient-Focused) -->
+                    <!-- Trust Strip (Concept-Focused) -->
                     <div class="flex items-center gap-4 sm:gap-6 pt-2 border-t border-[#D5DFD7]/80 text-[10px] sm:text-[11px] text-[#456353]">
                         <div class="flex items-center gap-1.5">
                             <span class="text-[#2D5A46]">✓</span>
-                            <span>Doctor-Led Assessments</span>
+                            <span>Restrained Editorial Rhythm</span>
                         </div>
                         <div class="flex items-center gap-1.5">
                             <span class="text-[#2D5A46]">✓</span>
-                            <span>Dedicated Consultations</span>
+                            <span>Transparent Information Flow</span>
                         </div>
                         <div class="hidden sm:flex items-center gap-1.5">
                             <span class="text-[#2D5A46]">✓</span>
-                            <span>Transparent Fees</span>
+                            <span>Zero Cluttered Timers</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 3. Interactive Clinical Focus Explorer -->
-            <div class="px-6 sm:px-10 py-6 bg-[#E4EDE6]/60 border-t border-[#D5DFD7] relative z-10">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <div>
-                        <span class="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-[#2D5A46] block">Clinical Evaluation Explorer</span>
-                        <h4 class="font-serif text-lg sm:text-xl font-normal text-[#1A2E23]">Select an Area of Focus to Inspect Assessment Criteria</h4>
+            <!-- 3. Care Philosophy Editorial Essay & Central Pullquote -->
+            <div id="aurora-philosophy-essay" class="aurora-editorial-philosophy px-6 sm:px-10 py-10 bg-[#F8F5EE] border-t border-[#D5DFD7]">
+                <div class="max-w-4xl mx-auto">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#2D5A46] block mb-2">Editorial Care Philosophy</span>
+                    <h4 class="font-serif text-2xl sm:text-3xl font-light text-[#1A2E23] leading-tight mb-6">
+                        The Philosophy of Restraint in Aesthetic Medicine.
+                    </h4>
+
+                    <!-- Pullquote -->
+                    <blockquote class="my-6 p-6 rounded-2xl bg-white border-l-4 border-[#2D5A46] shadow-xs">
+                        <p class="font-serif italic text-base sm:text-xl text-[#1A2E23] leading-relaxed">
+                            &ldquo;Aesthetic medicine websites should be conservative, patient, and anatomically grounded. We believe in presenting natural character over dramatic claims.&rdquo;
+                        </p>
+                        <cite class="block text-[11px] font-mono text-[#2D5A46] mt-3 not-italic uppercase tracking-wider">
+                            — Editorial Design Principle · Velora Digital
+                        </cite>
+                    </blockquote>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-[#456353] leading-relaxed pt-2">
+                        <p>
+                            Digital communication for healthcare and aesthetic practices requires an unhurried, evidence-informed tone. Rather than accelerating conversions through aggressive promotional timers or dramatic before-and-after promises, a high-trust digital presence honors patient autonomy and realistic expectations.
+                        </p>
+                        <p>
+                            By structuring clinical services around clear anatomical principles, transparent treatment intervals, and thoughtful home-care guidance, medical practitioners foster genuine alignment before a prospective patient ever schedules their first consultation.
+                        </p>
                     </div>
-                    <span id="aurora-approach-status" class="text-[10px] font-mono text-[#2D5A46] bg-[#2D5A46]/10 px-2.5 py-1 rounded-full border border-[#2D5A46]/20 self-start sm:self-auto">
-                        [CARE FOCUS: FACIAL HARMONY]
+                </div>
+            </div>
+
+            <!-- 4. Interactive Care Directory (Expandable Accordion) -->
+            <div id="aurora-directory" class="aurora-care-accordion px-6 sm:px-10 py-8 bg-[#E4EDE6]/50 border-t border-[#D5DFD7] relative z-10">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-[#2D5A46] block">SAMPLE CARE CONTENT · CONCEPTUAL INFORMATION ARCHITECTURE</span>
+                        <h4 class="font-serif text-lg sm:text-xl font-normal text-[#1A2E23]">How an Aesthetic Clinic Website Organizes Care Guidance</h4>
+                    </div>
+                    <span class="text-[10px] font-mono text-[#2D5A46] bg-[#2D5A46]/10 px-2.5 py-1 rounded-full border border-[#2D5A46]/20 self-start sm:self-auto">
+                        [INTERACTIVE ACCORDION DIRECTORY]
                     </span>
                 </div>
 
-                <!-- 3 Selectable Focus Tabs -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" role="tablist" aria-label="Clinical Areas of Focus">
-                    <button type="button" id="aurora-tab-harmonization" class="aurora-approach-tab active tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-white border border-[#2D5A46] shadow-xs">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#2D5A46] block mb-1">Focus 01</span>
-                        <span class="text-sm font-semibold text-[#1A2E23] block">Facial Architecture &amp; Symmetry</span>
-                        <p class="text-[11px] text-[#456353] mt-1 leading-normal">Subtle volumetric balance restoring natural profile contours without exaggerated fullness.</p>
-                    </button>
-                    <button type="button" id="aurora-tab-restoration" class="aurora-approach-tab tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-white/70 hover:bg-white border border-[#D5DFD7] hover:border-[#2D5A46]">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#C88A75] block mb-1">Focus 02</span>
-                        <span class="text-sm font-semibold text-[#1A2E23] block">Dermal Health &amp; Barrier Renewal</span>
-                        <p class="text-[11px] text-[#456353] mt-1 leading-normal">Evidence-based hydration, collagen conditioning, and texture refining for resilient skin vitality.</p>
-                    </button>
-                    <button type="button" id="aurora-tab-preservation" class="aurora-approach-tab tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-white/70 hover:bg-white border border-[#D5DFD7] hover:border-[#2D5A46]">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#2D5A46] block mb-1">Focus 03</span>
-                        <span class="text-sm font-semibold text-[#1A2E23] block">Preventative Skin Maintenance</span>
-                        <p class="text-[11px] text-[#456353] mt-1 leading-normal">Physician-guided skin conditioning and structured preventative regimens for long-term health.</p>
-                    </button>
-                </div>
+                <!-- Accordion Items -->
+                <div class="space-y-3" role="region" aria-label="Conceptual Care Directory">
 
-                <!-- Dynamic Clinical Guidance Note -->
-                <div id="aurora-focus-detail" class="mt-4 p-4 rounded-xl bg-white/90 border border-[#D5DFD7] text-xs text-[#2D5A46] leading-relaxed transition-all duration-500">
-                    <strong class="font-semibold text-[#1A2E23]">Doctor's Assessment Focus:</strong> Comprehensive evaluation of facial balance, natural tissue contours, and anatomical proportion during your consultation. Care plans emphasize conservative, subtle restoration.
-                </div>
-            </div>
-
-            <!-- 4. Clinical Care Philosophy: Medical Restraint & Ethical Framework -->
-            <div class="px-6 sm:px-10 py-10 bg-[#F8F5EE] border-t border-[#D5DFD7]">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                    <div class="lg:col-span-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-[#2D5A46] block mb-2">Care Philosophy</span>
-                        <h4 class="font-serif text-2xl sm:text-3xl font-light text-[#1A2E23] leading-tight mb-4">
-                            A Conservative, Anatomical Approach to Aesthetic Medicine.
-                        </h4>
-                        <p class="text-xs sm:text-sm text-[#456353] leading-relaxed mb-4">
-                            We believe aesthetic medicine should be quiet, disciplined, and strictly individual. Rather than chasing ephemeral trends or dramatic interventions, our clinical practice focuses on anatomical integrity, restorative cellular health, and subtle balance.
-                        </p>
-                        <p class="text-xs sm:text-sm text-[#456353] leading-relaxed">
-                            Every patient consultation begins with an unhurried anatomical evaluation. We establish realistic, transparent expectations and recommend care pathways that preserve your natural facial identity.
-                        </p>
-                    </div>
-                    <div class="lg:col-span-6 bg-white p-6 sm:p-7 rounded-2xl border border-[#D5DFD7] shadow-xs">
-                        <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-[#C88A75] block mb-3">CLINICAL ETHICS &amp; PRINCIPLES</span>
-                        <div class="space-y-4 text-xs text-[#456353]">
-                            <div class="pb-3 border-b border-[#E4EDE6]">
-                                <div class="font-semibold text-[#1A2E23] mb-1">Doctor-Led Direct Assessments</div>
-                                <p class="leading-relaxed">All evaluations and procedures are directed by a qualified physician. We do not use sales coordinators or standard treatment packages.</p>
-                            </div>
-                            <div class="pb-3 border-b border-[#E4EDE6]">
-                                <div class="font-semibold text-[#1A2E23] mb-1">Anatomical Conservatism</div>
-                                <p class="leading-relaxed">Prioritizing natural tissue support, skin barrier health, and conservative placement to prevent distortion.</p>
-                            </div>
+                    <!-- Accordion Item 1: Facial Care -->
+                    <div class="aurora-accordion-item rounded-xl bg-white border border-[#D5DFD7] overflow-hidden transition-all duration-300 shadow-xs" data-category="facial">
+                        <button type="button" class="aurora-accordion-btn tactile-control w-full p-4 sm:p-5 flex items-center justify-between text-left transition-colors hover:bg-[#F8F5EE] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2D5A46]" aria-expanded="true" aria-controls="aurora-content-facial">
                             <div>
-                                <div class="font-semibold text-[#1A2E23] mb-1">Upfront Fee Transparency</div>
-                                <p class="leading-relaxed">Detailed fee schedules provided before any procedure commences. No surprise billings or unnecessary add-ons.</p>
+                                <span class="text-[9px] font-bold uppercase tracking-wider text-[#2D5A46] block mb-0.5">Category 01</span>
+                                <span class="font-serif text-base sm:text-lg text-[#1A2E23] font-normal block">Facial Care</span>
+                                <span class="text-[11px] text-[#456353] block mt-0.5">Facial Anatomy &amp; Structural Proportion Overviews</span>
+                            </div>
+                            <span class="aurora-chevron text-xs font-mono text-[#2D5A46] transition-transform duration-300 transform rotate-180">▲</span>
+                        </button>
+                        <div id="aurora-content-facial" class="aurora-accordion-content px-4 sm:px-5 pb-5 pt-1 border-t border-[#E4EDE6] text-xs text-[#456353] leading-relaxed">
+                            <p class="mb-3">
+                                <strong class="text-[#1A2E23]">Sample Information Architecture:</strong> This category illustrates how a healthcare platform educates prospective patients on facial balance, soft-tissue volume distribution, and natural expression dynamics.
+                            </p>
+                            <div class="p-3 rounded-lg bg-[#F8F5EE] border border-[#D5DFD7] text-[11px] text-[#2D5A46] flex flex-wrap items-center gap-3">
+                                <span>· Anatomical landmark overviews</span>
+                                <span>· Profile contour guidance</span>
+                                <span>· Natural character preservation</span>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Accordion Item 2: Skin Health -->
+                    <div class="aurora-accordion-item rounded-xl bg-white border border-[#D5DFD7] overflow-hidden transition-all duration-300 shadow-xs" data-category="skin">
+                        <button type="button" class="aurora-accordion-btn tactile-control w-full p-4 sm:p-5 flex items-center justify-between text-left transition-colors hover:bg-[#F8F5EE] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2D5A46]" aria-expanded="false" aria-controls="aurora-content-skin">
+                            <div>
+                                <span class="text-[9px] font-bold uppercase tracking-wider text-[#C88A75] block mb-0.5">Category 02</span>
+                                <span class="font-serif text-base sm:text-lg text-[#1A2E23] font-normal block">Skin Health</span>
+                                <span class="text-[11px] text-[#456353] block mt-0.5">Barrier Conditioning &amp; Environmental Defense</span>
+                            </div>
+                            <span class="aurora-chevron text-xs font-mono text-[#2D5A46] transition-transform duration-300">▼</span>
+                        </button>
+                        <div id="aurora-content-skin" class="aurora-accordion-content hidden px-4 sm:px-5 pb-5 pt-1 border-t border-[#E4EDE6] text-xs text-[#456353] leading-relaxed">
+                            <p class="mb-3">
+                                <strong class="text-[#1A2E23]">Sample Information Architecture:</strong> Demonstrates the digital presentation of epidermal health, skin barrier conditioning, and evidence-informed routines.
+                            </p>
+                            <div class="p-3 rounded-lg bg-[#F8F5EE] border border-[#D5DFD7] text-[11px] text-[#2D5A46] flex flex-wrap items-center gap-3">
+                                <span>· Barrier resilience education</span>
+                                <span>· Photoprotective defense principles</span>
+                                <span>· Gentle formulation guidance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 3: Long-Term Care -->
+                    <div class="aurora-accordion-item rounded-xl bg-white border border-[#D5DFD7] overflow-hidden transition-all duration-300 shadow-xs" data-category="longterm">
+                        <button type="button" class="aurora-accordion-btn tactile-control w-full p-4 sm:p-5 flex items-center justify-between text-left transition-colors hover:bg-[#F8F5EE] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2D5A46]" aria-expanded="false" aria-controls="aurora-content-longterm">
+                            <div>
+                                <span class="text-[9px] font-bold uppercase tracking-wider text-[#2D5A46] block mb-0.5">Category 03</span>
+                                <span class="font-serif text-base sm:text-lg text-[#1A2E23] font-normal block">Long-Term Care</span>
+                                <span class="text-[11px] text-[#456353] block mt-0.5">Maintenance Cadences &amp; Home-Care Regimens</span>
+                            </div>
+                            <span class="aurora-chevron text-xs font-mono text-[#2D5A46] transition-transform duration-300">▼</span>
+                        </button>
+                        <div id="aurora-content-longterm" class="aurora-accordion-content hidden px-4 sm:px-5 pb-5 pt-1 border-t border-[#E4EDE6] text-xs text-[#456353] leading-relaxed">
+                            <p class="mb-3">
+                                <strong class="text-[#1A2E23]">Sample Information Architecture:</strong> Showcases how a clinic presents phased treatment intervals, seasonal regimen adaptations, and proactive maintenance cadences.
+                            </p>
+                            <div class="p-3 rounded-lg bg-[#F8F5EE] border border-[#D5DFD7] text-[11px] text-[#2D5A46] flex flex-wrap items-center gap-3">
+                                <span>· Longitudinal review milestones</span>
+                                <span>· Home-care regimen instructions</span>
+                                <span>· Clear continuity guidelines</span>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
-            <!-- 5. Transparent Assessment Framework: 3-Stage Patient Intake Pathway -->
-            <div id="aurora-protocols-section" class="px-6 sm:px-10 py-8 border-t border-[#D5DFD7] bg-[#E4EDE6]/30">
+            <!-- 5. Sample Consultation UX (Numbered Stepped Protocol) -->
+            <div id="aurora-consultation-ux" class="aurora-consultation-ux px-6 sm:px-10 py-8 border-t border-[#D5DFD7] bg-[#F8F5EE]">
                 <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#D5DFD7]">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#456353]">Patient Assessment Framework</span>
-                    <span class="text-[11px] text-[#2D5A46] font-medium">Unhurried 3-Stage Clinical Consultation</span>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#456353]">CONCEPT INTERACTION · PATIENT INFORMATION FLOW</span>
+                    <span class="text-[11px] text-[#2D5A46] font-medium">3-Stage Information Architecture</span>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
+                <div class="space-y-4 max-w-3xl">
+                    <div class="p-4 sm:p-5 rounded-xl bg-white border border-[#D5DFD7] shadow-xs flex items-start gap-4">
+                        <span class="text-xs font-mono font-bold text-[#2D5A46] bg-[#E4EDE6] px-2.5 py-1 rounded">01</span>
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[STAGE 01]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Clinical Intake &amp; Health Review</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">In-depth exploration of health history, lifestyle factors, skin sensitivity profiles, and personal aesthetic objectives.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Format: In-Person</span>
-                            <span class="font-semibold text-[#2D5A46]">Dedicated Dialogue</span>
+                            <h5 class="font-serif text-base font-normal text-[#1A2E23] mb-1">Initial Consultation Structure</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed">Explaining how clinics introduce health review expectations, personal history exploration, and patient objectives clearly on digital channels.</p>
                         </div>
                     </div>
-                    <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
+                    <div class="p-4 sm:p-5 rounded-xl bg-white border border-[#D5DFD7] shadow-xs flex items-start gap-4">
+                        <span class="text-xs font-mono font-bold text-[#C88A75] bg-[#C88A75]/10 px-2.5 py-1 rounded">02</span>
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#C88A75] block mb-2">[STAGE 02]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Anatomical &amp; Tissue Evaluation</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Careful assessment of structural tissue volume, dynamic facial movement, and epidermal barrier resilience.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Review: Physician-Led</span>
-                            <span class="font-semibold text-[#C88A75]">Clinical Analysis</span>
+                            <h5 class="font-serif text-base font-normal text-[#1A2E23] mb-1">Treatment Planning Overview</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed">Demonstrating clear digital presentation of personalized treatment interval guidelines and transparent procedural parameters.</p>
                         </div>
                     </div>
-                    <div class="p-5 rounded-2xl bg-white border border-[#D5DFD7] shadow-xs flex flex-col justify-between">
+                    <div class="p-4 sm:p-5 rounded-xl bg-white border border-[#D5DFD7] shadow-xs flex items-start gap-4">
+                        <span class="text-xs font-mono font-bold text-[#2D5A46] bg-[#E4EDE6] px-2.5 py-1 rounded">03</span>
                         <div>
-                            <span class="text-xs font-mono font-bold text-[#2D5A46] block mb-2">[STAGE 03]</span>
-                            <h5 class="font-serif text-lg font-normal text-[#1A2E23] mb-2">Tailored Care Strategy</h5>
-                            <p class="text-xs text-[#456353] leading-relaxed mb-4">Personalized recommendations outlining proposed treatment intervals, home care routines, and transparent cost schedules.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#E4EDE6] flex items-center justify-between gap-2 text-[11px]">
-                            <span class="text-[#456353]">Outcome: Written Plan</span>
-                            <span class="font-semibold text-[#2D5A46]">Zero Sales Pressure</span>
+                            <h5 class="font-serif text-base font-normal text-[#1A2E23] mb-1">Care Continuity Guidance</h5>
+                            <p class="text-xs text-[#456353] leading-relaxed">Demonstrating transparent post-care recommendations, seasonal skin reviews, and home routine instructions.</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 6. Calming High-Trust Consultation Conversion Section -->
-            <div id="aurora-intake-section" class="px-6 sm:px-10 py-8 bg-[#1A2E23] text-[#F8F5EE] flex flex-col sm:flex-row items-center justify-between gap-6">
+            <!-- 6. Consultation Intake UX Demo (Concept Interaction) -->
+            <div id="aurora-intake-demo" class="aurora-intake-ux-demo px-6 sm:px-10 py-8 border-t border-[#D5DFD7] bg-[#E4EDE6]/40">
+                <div class="max-w-2xl">
+                    <span class="text-[9px] uppercase tracking-widest text-[#2D5A46] font-bold block mb-1">CONCEPT INTERACTION · NOT A CLINIC INTAKE</span>
+                    <h5 class="font-serif text-xl sm:text-2xl font-light text-[#1A2E23] mb-2">Sample Consultation Intake UX</h5>
+                    <p class="text-xs text-[#456353] mb-5">
+                        Test this interactive prototype to explore how clean form controls and transparent field styling enhance patient intake clarity.
+                    </p>
+
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-[#D5DFD7] space-y-4 shadow-xs">
+                        <div>
+                            <label class="text-[11px] font-bold text-[#1A2E23] uppercase tracking-wider block mb-2">1. Select Focus Interest</label>
+                            <div class="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Sample Focus Interest">
+                                <button type="button" class="aurora-concern-btn active tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#2D5A46] text-white transition-colors" data-value="Facial Care">Facial Care</button>
+                                <button type="button" class="aurora-concern-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#F8F5EE] text-[#1A2E23] border border-[#D5DFD7] hover:bg-[#E4EDE6] transition-colors" data-value="Skin Health">Skin Health</button>
+                                <button type="button" class="aurora-concern-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#F8F5EE] text-[#1A2E23] border border-[#D5DFD7] hover:bg-[#E4EDE6] transition-colors" data-value="Long-Term Care">Long-Term Care</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="text-[11px] font-bold text-[#1A2E23] uppercase tracking-wider block mb-2">2. Preferred Consultation Window</label>
+                            <div class="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Sample Time Window">
+                                <button type="button" class="aurora-window-btn active tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#2D5A46] text-white transition-colors" data-value="Morning">Morning</button>
+                                <button type="button" class="aurora-window-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#F8F5EE] text-[#1A2E23] border border-[#D5DFD7] hover:bg-[#E4EDE6] transition-colors" data-value="Afternoon">Afternoon</button>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 flex items-center justify-between border-t border-[#E4EDE6]">
+                            <span id="aurora-demo-status" class="text-[11px] font-mono text-[#2D5A46]">
+                                [SAMPLE SELECTION: Facial Care · Morning]
+                            </span>
+                            <button type="button" id="aurora-test-intake-btn" class="tactile-control px-4 py-2 rounded-full bg-[#1A2E23] text-white text-xs font-semibold hover:bg-[#2D5A46] transition-colors">
+                                Test Sample Intake Flow
+                            </button>
+                        </div>
+
+                        <div id="aurora-demo-feedback" class="hidden p-3 rounded-xl bg-[#E4EDE6] text-xs text-[#2D5A46] font-medium border border-[#C8DACF]">
+                            In a live client deployment, this interface would connect to the clinic&#39;s configured enquiry or booking workflow.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Calming High-Trust Consultation Conversion Section -->
+            <div id="aurora-commission-section" class="px-6 sm:px-10 py-8 bg-[#1A2E23] text-[#F8F5EE] flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div>
                     <span class="text-[9px] uppercase tracking-widest text-[#A3C4B2] font-semibold block mb-1">Velora Signature Design Concept</span>
-                    <h5 class="font-serif text-xl sm:text-2xl font-light text-white mb-1">Begin With an Unhurried Assessment</h5>
+                    <h5 class="font-serif text-xl sm:text-2xl font-light text-white mb-1">Commission a Healthcare Web Platform</h5>
                     <p class="text-xs text-[#E4EDE6] opacity-80 max-w-lg">
                         Aurora Clinic is a Velora Digital Signature Design Concept created to demonstrate modern, high-trust digital presence for medical and aesthetic practices. To discuss a healthcare web platform for your clinic, contact our studio.
                     </p>
                     <div class="flex flex-wrap items-center gap-4 mt-3 text-[10px] text-[#A3C4B2]">
-                        <span>✓ Bespoke Medical Design</span>
+                        <span>✓ Bespoke Healthcare Design</span>
                         <span>✓ Patient Trust Architecture</span>
                         <span>✓ Direct Studio Consultation</span>
                     </div>
                 </div>
                 <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
                     <a href="mailto:ravishnoob123@gmail.com?subject=Velora%20Digital%20Healthcare%20Web%20Design%20Enquiry&body=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20healthcare%20or%20clinic%20website%20project." class="tactile-control px-6 py-3 rounded-full bg-[#E4EDE6] text-[#1A2E23] text-xs font-semibold hover:bg-white transition-colors shadow-sm text-center">
-                        Discuss Clinic Web Project →
+                        Discuss Clinic Web Design →
                     </a>
                     <a href="tel:+917303733735" class="tactile-control px-4 py-3 rounded-full border border-[#456353] text-[#E4EDE6] text-xs font-medium hover:bg-[#2D5A46] transition-colors text-center" title="Velora Digital Studio Phone">
                         +91 73037 33735
@@ -348,9 +420,9 @@ function renderAuroraWorld() {
                 </div>
             </div>
 
-            <!-- 7. Aurora Colophon Bar -->
+            <!-- 8. Aurora Colophon Bar -->
             <div class="px-5 sm:px-10 py-3 bg-[#E4EDE6] border-t border-[#D5DFD7] flex items-center justify-between text-[10px] sm:text-[11px] text-[#456353]">
-                <span>Aurora Clinic · Signature Design Concept by Velora Digital · Medical &amp; Aesthetic Flagship</span>
+                <span>Aurora Clinic · Signature Design Concept by Velora Digital · Healthcare Digital Atelier</span>
                 <span class="font-serif italic text-xs text-[#2D5A46]">Velora Digital Showcase</span>
             </div>
         </div>
@@ -374,7 +446,7 @@ function renderAaravWorld() {
                 </svg>
             </div>
 
-            <!-- 1. Aarav Masthead: Monolith Axis & Direct Broker Action -->
+            <!-- 1. Aarav Masthead: Monolith Axis & Datum Marker -->
             <div class="px-5 sm:px-10 py-4 sm:py-5 border-b border-[#1E3048] flex items-center justify-between bg-[#0A1320]/95 relative z-10 sticky top-0 backdrop-blur-md">
                 <div class="flex items-center gap-2 sm:gap-3">
                     <span class="font-mono text-xs text-[#D4A853] font-bold tracking-widest">+</span>
@@ -382,13 +454,12 @@ function renderAaravWorld() {
                     <span class="text-[10px] font-mono uppercase tracking-widest text-[#8EADC4] hidden sm:inline-block">· RESIDENTIAL ADVISORY</span>
                 </div>
                 <div class="flex items-center gap-3 sm:gap-6 text-xs text-[#8EADC4] font-mono">
-                    <a href="#aarav-typology-section" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">[01] Typologies</a>
-                    <a href="#aarav-studies-section" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">[02] Spatial Studies</a>
-                    <a href="#aarav-journey-section" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">[03] Acquisition Journey</a>
-                    <a href="#aarav-advisory-section" id="aarav-nav-cta" class="tactile-control px-3.5 py-1.5 rounded-none text-xs font-bold font-mono bg-[#D4A853] text-[#0A1320] hover:bg-white transition-colors shadow-xs inline-flex items-center gap-1.5">
-                        Advisory Briefing &rarr;
-                    </a>
-                    <span class="px-2 py-0.5 text-[9px] uppercase tracking-wider font-bold bg-[#D4A853]/20 text-[#D4A853] border border-[#D4A853]/40">Concept</span>
+                    <a href="#aarav-typologies" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">[01] Typologies</a>
+                    <a href="#aarav-framework" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">[02] Advisory Framework</a>
+                    <a href="#aarav-dossier-viewer" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">[03] Spatial Dossier</a>
+                    <span class="px-2 py-0.5 text-[9px] uppercase tracking-wider font-bold bg-[#D4A853]/20 text-[#D4A853] border border-[#D4A853]/40">
+                        [DATUM: SPATIAL STUDY · CONCEPT]
+                    </span>
                 </div>
             </div>
 
@@ -412,34 +483,34 @@ function renderAaravWorld() {
                     <!-- Left: Monumental Typography & Overview -->
                     <div class="lg:col-span-7">
                         <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#142236] text-[#D4A853] text-[9px] sm:text-[10px] font-mono tracking-widest uppercase mb-4 sm:mb-5 border-l-2 border-[#D4A853]">
-                            <span>SIGNATURE DESIGN CONCEPT · RESIDENTIAL ADVISORY</span>
+                            <span>SIGNATURE WEBSITE CONCEPT · ARCHITECTURAL STUDY</span>
                         </div>
 
                         <h3 class="font-sans text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6">
-                            MONUMENTAL RESIDENCES. UNCOMPROMISING ARCHITECTURAL INTEGRITY.
+                            MONUMENTAL RESIDENCES. ARCHITECTURAL RIGOR.
                         </h3>
 
-                        <p class="text-xs sm:text-base text-[#8EADC4] font-normal leading-relaxed max-w-lg mb-6 sm:mb-8">
-                            Direct developer representation for high-value residential acquisitions. Verified RERA documentation, volumetric architectural studies, and private broker advisory for distinguished properties.
+                        <p class="text-xs sm:text-base text-[#8EADC4] font-normal leading-relaxed max-w-lg mb-6 sm:mb-8 font-mono">
+                            A Velora signature website concept demonstrating high-value property marketing through spatial planning, volumetric elevations, and frictionless private broker lead routing.
                         </p>
 
                         <!-- Action Controls -->
                         <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-                            <a href="#aarav-advisory-section" id="aarav-primary-cta" class="tactile-control px-6 py-3 rounded-none bg-[#D4A853] text-slate-950 text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors inline-flex items-center gap-2 shadow-sm">
-                                <span>REQUEST ADVISORY DOSSIER</span>
-                                <span>&rarr;</span>
+                            <a href="#aarav-typologies" id="aarav-primary-cta" class="tactile-control px-6 py-3 rounded-none bg-[#D4A853] text-slate-950 text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors inline-flex items-center gap-2 shadow-sm">
+                                <span>EXPLORE RESIDENTIAL TYPOLOGIES</span>
+                                <span>↓</span>
                             </a>
-                            <button type="button" id="aarav-interaction-trigger" class="tactile-control px-5 py-3 rounded-none bg-[#142236] border border-[#223854] text-[#ECE7DF] text-xs font-bold font-mono tracking-wider hover:bg-[#1E3048] transition-colors flex items-center gap-2">
-                                <span class="btn-label">EXPLORE ARCHITECTURAL STUDIES</span>
-                                <span class="interaction-arrow inline-block transition-transform duration-300">&darr;</span>
-                            </button>
+                            <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20real%20estate%20web%20platform%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control px-5 py-3 rounded-none bg-[#142236] border border-[#223854] text-[#ECE7DF] text-xs font-bold font-mono tracking-wider hover:bg-[#1E3048] transition-colors flex items-center gap-2">
+                                <span>DISCUSS REAL ESTATE PLATFORM</span>
+                                <span>→</span>
+                            </a>
                         </div>
 
-                        <!-- Trust Fact Strip -->
+                        <!-- Trust Concept Strip -->
                         <div class="flex items-center gap-4 sm:gap-6 pt-2 border-t border-[#1E3048] text-[10px] sm:text-[11px] font-mono text-[#8EADC4]">
-                            <span>[VERIFIED RERA DOCUMENTATION]</span>
-                            <span>[DIRECT DEVELOPER MANDATE]</span>
-                            <span class="hidden sm:inline">[PRIVATE CLIENT ADVISORY]</span>
+                            <span>[SPATIAL VOLUME ANALYSIS]</span>
+                            <span>[SOLAR ORIENTATION STUDIES]</span>
+                            <span class="hidden sm:inline">[DIRECT INQUIRY ROUTING]</span>
                         </div>
                     </div>
 
@@ -447,7 +518,7 @@ function renderAaravWorld() {
                     <div class="lg:col-span-5 bg-[#142236] p-4 sm:p-6 border border-[#223854] relative overflow-hidden">
                         <div class="flex items-center justify-between text-[10px] font-mono text-[#8EADC4] mb-3 pb-2 border-b border-[#223854]">
                             <span>AXONOMETRIC STRUCTURAL ELEVATION</span>
-                            <span id="aarav-fig-label" class="text-[#D4A853] transition-colors duration-300 font-bold">[STUDY 01 // VOLUMETRIC MASSING]</span>
+                            <span id="aarav-fig-label" class="text-[#D4A853] transition-colors duration-300 font-bold">[TYPOLOGY 01 // VOLUMETRIC MASSING]</span>
                         </div>
                         <div class="h-48 sm:h-60 flex items-center justify-center">
                             <svg viewBox="0 0 280 220" class="w-full h-full max-h-56">
@@ -484,156 +555,166 @@ function renderAaravWorld() {
                 </div>
             </div>
 
-            <!-- 3. Interactive Architectural Spatial Studies Section -->
-            <div id="aarav-studies-section" class="px-6 sm:px-10 py-6 bg-[#0E1A2C] border-t border-[#1E3048] relative z-10">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <!-- 3. Curated Typologies Showcase: Split Master-Detail -->
+            <div id="aarav-typologies" class="aarav-typology-master-detail px-6 sm:px-10 py-8 border-t border-[#1E3048] bg-[#0E1A2C] font-mono relative z-10">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 pb-2 border-b border-[#1E3048]">
                     <div>
-                        <span class="text-[9px] font-mono uppercase tracking-widest text-[#D4A853] block">Architectural Spatial Studies</span>
-                        <h4 class="font-sans text-base sm:text-lg font-bold text-white uppercase tracking-wider">Select Study to Inspect Architectural Geometry &amp; Planning</h4>
+                        <span class="text-[9px] uppercase tracking-widest text-[#D4A853] block">ILLUSTRATIVE RESIDENTIAL TYPOLOGY · ARCHITECTURAL STUDY</span>
+                        <h4 class="font-sans text-base sm:text-lg font-bold text-white uppercase tracking-wider">Curated Spatial Typology Elevation</h4>
                     </div>
-                    <span id="aarav-mode-status" class="text-[10px] font-mono text-[#D4A853] bg-[#D4A853]/10 px-2.5 py-1 border border-[#D4A853]/30 self-start sm:self-auto">
-                        [STUDY 01 // VOLUMETRIC MASSING]
-                    </span>
+                    <span class="text-[10px] text-[#8EADC4] self-start sm:self-auto">[MASTER-DETAIL STUDY INTERACTION]</span>
                 </div>
 
-                <!-- 4 Interactive Mode Buttons -->
-                <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 font-mono" role="tablist" aria-label="Architectural Studies">
-                    <button type="button" id="aarav-tab-elevation" class="aarav-explorer-tab active tactile-control p-3.5 bg-[#142236] border-2 border-[#D4A853] text-left">
-                        <span class="text-[9px] text-[#D4A853] block font-bold">STUDY 01</span>
-                        <span class="text-xs font-bold text-white block mt-0.5">Volumetric Massing</span>
-                        <span class="text-[10px] text-[#8EADC4] block mt-1">Spatial volume ratios &amp; envelope</span>
-                    </button>
-                    <button type="button" id="aarav-tab-plan" class="aarav-explorer-tab tactile-control p-3.5 bg-[#142236]/70 hover:bg-[#142236] border border-[#223854] text-left">
-                        <span class="text-[9px] text-[#8EADC4] block font-bold">STUDY 02</span>
-                        <span class="text-xs font-bold text-white block mt-0.5">Structural Elevation</span>
-                        <span class="text-[10px] text-[#8EADC4] block mt-1">Vertical datum &amp; structural axes</span>
-                    </button>
-                    <button type="button" id="aarav-tab-materials" class="aarav-explorer-tab tactile-control p-3.5 bg-[#142236]/70 hover:bg-[#142236] border border-[#223854] text-left">
-                        <span class="text-[9px] text-[#8EADC4] block font-bold">STUDY 03</span>
-                        <span class="text-xs font-bold text-white block mt-0.5">Solar &amp; Orientation</span>
-                        <span class="text-[10px] text-[#8EADC4] block mt-1">Diurnal light paths &amp; setbacks</span>
-                    </button>
-                    <button type="button" id="aarav-tab-connectivity" class="aarav-explorer-tab tactile-control p-3.5 bg-[#142236]/70 hover:bg-[#142236] border border-[#223854] text-left">
-                        <span class="text-[9px] text-[#8EADC4] block font-bold">STUDY 04</span>
-                        <span class="text-xs font-bold text-white block mt-0.5">Perimeter Grounds</span>
-                        <span class="text-[10px] text-[#8EADC4] block mt-1">Ingress paths &amp; privacy buffers</span>
-                    </button>
-                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-                <!-- Dynamic Architectural Study Detail Card -->
-                <div id="aarav-study-detail" class="mt-4 p-4 bg-[#142236] border border-[#223854] font-mono">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">
-                        <span class="text-[11px] text-[#D4A853] font-bold">ARCHITECTURAL RATIONALE: VOLUMETRIC MASSING</span>
-                        <span class="text-[10px] text-[#8EADC4]">STUDY: ENVELOPE DENSITY</span>
+                    <!-- Left: Master Selector (3 Typologies) -->
+                    <div class="lg:col-span-5 space-y-3" role="tablist" aria-label="Curated Residential Typologies">
+                        <button type="button" id="aarav-type-btn-1" class="aarav-typology-tab active tactile-control w-full p-4 bg-[#142236] border-2 border-[#D4A853] text-left transition-all duration-300 shadow-xs" data-typology="enclave">
+                            <span class="text-[9px] text-[#D4A853] block font-bold mb-0.5">TYPOLOGY 01</span>
+                            <span class="font-sans text-sm font-bold text-white uppercase block">The Monolith Enclaves</span>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed font-sans mt-1">Masonry massing, central light courtyards, and monolithic exterior architectural geometry.</p>
+                        </button>
+                        <button type="button" id="aarav-type-btn-2" class="aarav-typology-tab tactile-control w-full p-4 bg-[#142236]/60 hover:bg-[#142236] border border-[#223854] text-left transition-all duration-300" data-typology="terrace">
+                            <span class="text-[9px] text-[#8EADC4] block font-bold mb-0.5">TYPOLOGY 02</span>
+                            <span class="font-sans text-sm font-bold text-white uppercase block">The Elevated Terraces</span>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed font-sans mt-1">Dual-aspect sheltered loggias, floor-to-ceiling thermal glazing, and expansive panoramic sightlines.</p>
+                        </button>
+                        <button type="button" id="aarav-type-btn-3" class="aarav-typology-tab tactile-control w-full p-4 bg-[#142236]/60 hover:bg-[#142236] border border-[#223854] text-left transition-all duration-300" data-typology="grounds">
+                            <span class="text-[9px] text-[#8EADC4] block font-bold mb-0.5">TYPOLOGY 03</span>
+                            <span class="font-sans text-sm font-bold text-white uppercase block">The Perimeter Grounds</span>
+                            <p class="text-xs text-[#8EADC4] leading-relaxed font-sans mt-1">Landscaped privacy buffers, acoustic shielding, and dedicated private resident access.</p>
+                        </button>
                     </div>
-                    <p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">
-                        The massing composition balances substantial volumetric density with open horizontal air pathways. Triple-height internal light cores draw ambient morning illumination into primary living quarters while mitigating solar thermal gain.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-4 text-[10px] text-[#8EADC4]">
-                        <span>· Verified RERA Title Verification</span>
-                        <span>· Engineered Acoustic Attenuation</span>
-                        <span>· Private Parking Footprint</span>
-                    </div>
-                </div>
-            </div>
 
-            <!-- 4. Architectural Typology Portfolio -->
-            <div id="aarav-typology-section" class="px-6 sm:px-10 py-8 border-t border-[#1E3048] bg-[#0A1320] font-mono">
-                <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#1E3048]">
-                    <span class="text-[10px] uppercase tracking-widest text-[#8EADC4]">Curated Residential Typologies</span>
-                    <span class="text-[11px] text-[#D4A853]">Direct Developer Mandates</span>
-                </div>
+                    <!-- Right: Detail Specification & Study Card -->
+                    <div id="aarav-typology-spec" class="lg:col-span-7 bg-[#142236] p-5 sm:p-6 border border-[#223854] font-mono">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 mb-3 border-b border-[#223854]">
+                            <span class="text-xs text-[#D4A853] font-bold">TYPOLOGY SPECIFICATION: THE MONOLITH ENCLAVES</span>
+                            <span class="text-[10px] text-[#8EADC4]">STUDY: ENVELOPE DENSITY</span>
+                        </div>
+                        <p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-4">
+                            The spatial composition balances substantial masonry massing with open internal light courts. Central atrium voids draw ambient morning illumination deep into primary entertainment salons while passive shading reduces diurnal heat build-up.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 border-t border-[#223854] text-[10px] text-[#8EADC4]">
+                            <div class="p-2.5 bg-[#0A1320] border border-[#223854]">
+                                <span class="text-[#D4A853] block font-bold mb-0.5">CORE LIGHTING</span>
+                                <span>Triple-height central atrium</span>
+                            </div>
+                            <div class="p-2.5 bg-[#0A1320] border border-[#223854]">
+                                <span class="text-[#D4A853] block font-bold mb-0.5">ACOUSTICS</span>
+                                <span>Cavity acoustic attenuation</span>
+                            </div>
+                            <div class="p-2.5 bg-[#0A1320] border border-[#223854]">
+                                <span class="text-[#D4A853] block font-bold mb-0.5">INGRESS</span>
+                                <span>Subterranean private parking</span>
+                            </div>
+                        </div>
+                    </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="p-5 bg-[#142236] border border-[#223854] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 01</span>
-                            <h5 class="text-sm font-bold text-white uppercase mb-2">Residential Enclaves</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Refined spatial planning, central light courtyards, and monolithic exterior architectural geometry.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
-                            <span>STATUS: VETTED</span>
-                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
-                        </div>
-                    </div>
-                    <div class="p-5 bg-[#142236] border border-[#223854] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 02</span>
-                            <h5 class="text-sm font-bold text-white uppercase mb-2">Terrace Residences</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Elevated panoramic residences with deep sheltered loggias, floor-to-ceiling thermal glazing, and expansive sightlines.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
-                            <span>STATUS: VETTED</span>
-                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
-                        </div>
-                    </div>
-                    <div class="p-5 bg-[#142236] border border-[#223854] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] text-[#D4A853] block mb-1">TYPOLOGY 03</span>
-                            <h5 class="text-sm font-bold text-white uppercase mb-2">Perimeter Grounds</h5>
-                            <p class="text-xs text-[#8EADC4] leading-relaxed mb-4 font-sans">Substantial perimeter landscaping, acoustic privacy buffers, and dedicated private resident vehicular access.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#1E3048] flex items-center justify-between text-[10px] text-[#8EADC4]">
-                            <span>STATUS: VETTED</span>
-                            <span class="text-[#D4A853]">DOSSIER AVAILABLE</span>
-                        </div>
-                    </div>
                 </div>
             </div>
 
-            <!-- 5. The Acquisition Journey: 4-Step Advisory Protocol -->
-            <div id="aarav-journey-section" class="px-6 sm:px-10 py-10 bg-[#0E1A2C] border-t border-[#1E3048] font-mono">
+            <!-- 4. The Advisory Framework: 4-Phase Discovery Strip -->
+            <div id="aarav-framework" class="aarav-advisory-framework px-6 sm:px-10 py-10 bg-[#0A1320] border-t border-[#1E3048] font-mono">
                 <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#1E3048]">
-                    <span class="text-[10px] uppercase tracking-widest text-[#D4A853]">The Acquisition Journey</span>
-                    <span class="text-[10px] text-[#8EADC4]">Four-Stage Due Diligence Protocol</span>
+                    <span class="text-[10px] uppercase tracking-widest text-[#D4A853]">EXAMPLE ADVISORY FRAMEWORK · CONCEPTUAL METHODOLOGY</span>
+                    <span class="text-[10px] text-[#8EADC4]">Four-Stage Discovery Process</span>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     <div class="p-4 bg-[#142236] border border-[#223854]">
                         <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 01</span>
                         <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Spatial &amp; Programmatic Brief</h6>
-                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Establishing spatial footprint requirements, light orientation preferences, and geographical parameters.</p>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Establishing spatial footprint requirements, light orientation preferences, and volumetric parameters.</p>
                     </div>
                     <div class="p-4 bg-[#142236] border border-[#223854]">
                         <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 02</span>
-                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Title &amp; Legal Diligence</h6>
-                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Independent verification of RERA registration, developer mandates, encumbrance certificates, and conveyance history.</p>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Architectural Site Evaluation</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Terrain inspection, daylight validation, view corridor analysis, and perimeter noise assessment.</p>
                     </div>
                     <div class="p-4 bg-[#142236] border border-[#223854]">
                         <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 03</span>
-                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Private On-Site Inspection</h6>
-                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Accompanied spatial walkthrough, daylight validation, perimeter noise assessment, and finish specification audit.</p>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Structural Specification Audit</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Material durability review, thermal performance analysis, and mechanical engineering audit.</p>
                     </div>
                     <div class="p-4 bg-[#142236] border border-[#223854]">
                         <span class="text-[10px] text-[#D4A853] block font-bold mb-1">PHASE 04</span>
-                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Advisory Mandate &amp; Closing</h6>
-                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Commercial negotiation structuring, escrow coordination, and formal ownership conveyance management.</p>
+                        <h6 class="text-xs font-bold text-white uppercase mb-2 font-sans">Curated Portfolio Presentation</h6>
+                        <p class="text-[11px] text-[#8EADC4] leading-relaxed font-sans">Developing bespoke digital presentation assets and interactive dossiers for high-value properties.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Interactive Spatial Dossier Viewer: Multi-Sheet Blueprint Inspector -->
+            <div id="aarav-dossier-viewer" class="aarav-dossier-viewer px-6 sm:px-10 py-8 bg-[#0E1A2C] border-t border-[#1E3048] font-mono">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                    <div>
+                        <span class="text-[9px] uppercase tracking-widest text-[#D4A853] block">CONCEPTUAL PROPERTY PRESENTATION · SPATIAL DOSSIER</span>
+                        <h4 class="font-sans text-base sm:text-lg font-bold text-white uppercase tracking-wider">Interactive Spatial Dossier Inspector</h4>
+                    </div>
+                    <span class="text-[10px] text-[#8EADC4] self-start sm:self-auto">[SELECT SHEET TO INSPECT RATIONALE]</span>
+                </div>
+
+                <!-- 3 Sheet Tabs -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4" role="tablist" aria-label="Spatial Dossier Sheets">
+                    <button type="button" id="aarav-sheet-btn-1" class="aarav-dossier-tab active tactile-control p-3 bg-[#142236] border-2 border-[#D4A853] text-left" data-sheet="envelope">
+                        <span class="text-[9px] text-[#D4A853] block font-bold">SHEET 01</span>
+                        <span class="text-xs font-bold text-white block mt-0.5">Envelope &amp; Massing</span>
+                    </button>
+                    <button type="button" id="aarav-sheet-btn-2" class="aarav-dossier-tab tactile-control p-3 bg-[#142236]/70 hover:bg-[#142236] border border-[#223854] text-left" data-sheet="solar">
+                        <span class="text-[9px] text-[#8EADC4] block font-bold">SHEET 02</span>
+                        <span class="text-xs font-bold text-white block mt-0.5">Solar Orientation</span>
+                    </button>
+                    <button type="button" id="aarav-sheet-btn-3" class="aarav-dossier-tab tactile-control p-3 bg-[#142236]/70 hover:bg-[#142236] border border-[#223854] text-left" data-sheet="acoustic">
+                        <span class="text-[9px] text-[#8EADC4] block font-bold">SHEET 03</span>
+                        <span class="text-xs font-bold text-white block mt-0.5">Acoustic Buffers</span>
+                    </button>
+                </div>
+
+                <!-- Sheet Content Display Card -->
+                <div id="aarav-dossier-content" class="p-5 bg-[#142236] border border-[#223854]">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">
+                        <span class="text-xs text-[#D4A853] font-bold">ARCHITECTURAL RATIONALE: ENVELOPE DENSITY</span>
+                        <span class="text-[10px] text-[#8EADC4]">SHEET 01 // VOLUMETRIC ANALYSIS</span>
+                    </div>
+                    <p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">
+                        Illustrating how high-value development platforms present architectural massing ratios and thermal insulation strategies. Clear diagrams convey volumetric balance and natural air convection without complex engineering jargon.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 text-[10px] text-[#8EADC4]">
+                        <span>· Triple-glazing thermal envelope</span>
+                        <span>· Structural vertical clear spans</span>
+                        <span>· High-efficiency facade shading fins</span>
                     </div>
                 </div>
             </div>
 
             <!-- 6. Serious Acquisition Advisory Conversion Panel -->
-            <div id="aarav-advisory-section" class="px-6 sm:px-10 py-8 bg-[#142236] border-t border-[#1E3048] flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div id="aarav-commission-section" class="px-6 sm:px-10 py-8 bg-[#142236] border-t border-[#1E3048] flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div>
                     <span class="text-[9px] uppercase font-mono tracking-widest text-[#D4A853] block mb-1">VELORA SIGNATURE DESIGN CONCEPT</span>
-                    <h5 class="font-sans text-lg sm:text-xl font-black text-white uppercase tracking-wider mb-1">INITIATE PRIVATE ACQUISITION ADVISORY</h5>
+                    <h5 class="font-sans text-lg sm:text-xl font-black text-white uppercase tracking-wider mb-1">Commission a High-Value Real Estate Web Platform</h5>
                     <p class="text-xs text-[#8EADC4] font-mono max-w-lg">
-                        Aarav Properties is a high-value real estate web platform concept engineered by Velora Digital to demonstrate bespoke digital platforms for prime developers and residential advisories.
+                        Aarav Properties is a signature website concept created by Velora Digital demonstrating bespoke digital platforms for prime developers and residential advisories.
                     </p>
                     <div class="flex items-center gap-4 mt-3 text-[10px] font-mono text-[#8EADC4]">
                         <span>[BESPOKE REAL ESTATE PLATFORMS]</span>
                         <span>[DIRECT STUDIO DIALOGUE]</span>
                     </div>
                 </div>
-                <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20real%20estate%20web%20platform%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control shrink-0 px-6 py-3 rounded-none bg-[#D4A853] text-[#0A1320] text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors shadow-sm inline-flex items-center gap-2">
-                    <span>DISCUSS REAL ESTATE PLATFORM</span>
-                    <span>&rarr;</span>
-                </a>
+                <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+                    <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20real%20estate%20web%20platform%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control px-6 py-3 rounded-none bg-[#D4A853] text-[#0A1320] text-xs font-bold font-mono tracking-wider hover:bg-white transition-colors shadow-sm inline-flex items-center gap-2">
+                        <span>DISCUSS REAL ESTATE PLATFORM</span>
+                        <span>&rarr;</span>
+                    </a>
+                    <a href="tel:+917303733735" class="tactile-control px-4 py-3 rounded-none border border-[#223854] text-[#ECE7DF] text-xs font-bold font-mono hover:bg-[#1E3048] transition-colors" title="Velora Digital Studio Phone">
+                        +91 73037 33735
+                    </a>
+                </div>
             </div>
 
             <!-- 7. Aarav Bottom Colophon -->
             <div class="px-5 sm:px-10 py-3 bg-[#070C14] border-t border-[#1E3048] flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-[#8EADC4]">
-                <span>Aarav Properties · Signature Design Concept by Velora Digital · Prime Residential Web Advisory</span>
+                <span>Aarav Properties · Signature Design Concept by Velora Digital · Real Estate Digital Advisory</span>
                 <span class="text-[#D4A853] font-bold">VELORA DIGITAL SHOWCASE</span>
             </div>
         </div>
@@ -649,24 +730,24 @@ function renderSpiceWorld() {
             <div id="spice-halo-1" class="spice-ambient-halo absolute top-0 right-0 w-80 sm:w-96 h-80 sm:h-96 bg-[#C24628]/25 rounded-full blur-3xl pointer-events-none transition-all duration-700 ease-out" aria-hidden="true"></div>
             <div id="spice-halo-2" class="spice-ambient-halo absolute bottom-0 left-0 w-64 sm:w-80 h-64 sm:h-80 bg-[#E59124]/20 rounded-full blur-3xl pointer-events-none transition-all duration-700 ease-out" aria-hidden="true"></div>
 
-            <!-- 1. Spice Room Masthead & Instant Reservation Action -->
+            <!-- 1. Spice Room Masthead & Direct Reservation Anchor -->
             <div class="px-5 sm:px-10 py-4 sm:py-5 border-b border-[#521624] flex items-center justify-between bg-[#22070E]/95 relative z-10 sticky top-0 backdrop-blur-md">
                 <div class="flex items-center gap-2 sm:gap-3">
                     <span class="font-serif italic text-lg sm:text-2xl text-[#FAF2EA] font-normal tracking-wide">The Spice Room</span>
-                    <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold hidden sm:inline-block">· REGIONAL CULINARY ATELIER</span>
+                    <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold hidden sm:inline-block">· Sample Evening Menu &amp; Sensory Hospitality Experience</span>
                 </div>
                 <div class="flex items-center gap-3 sm:gap-6 text-xs text-[#DFBEB4] font-medium">
-                    <a href="#spice-hearth-section" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">The Hearth</a>
-                    <a href="#spice-tasting-section" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">Tasting Sequence</a>
-                    <a href="#spice-menu-section" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">Highlights</a>
-                    <a href="#spice-reservation-section" id="spice-nav-cta" class="tactile-control px-4 py-1.5 rounded-full text-xs font-semibold bg-[#C24628] text-white hover:bg-[#D95332] transition-colors shadow-xs inline-flex items-center gap-1">
-                        Reserve Seating &rarr;
+                    <a href="#spice-menu" class="hidden sm:inline-block hover:text-white transition-colors cursor-pointer">Printed Menu</a>
+                    <a href="#spice-hearth" class="hidden md:inline-block hover:text-white transition-colors cursor-pointer">The Hearth</a>
+                    <a href="#spice-spaces" class="hidden lg:inline-block hover:text-white transition-colors cursor-pointer">Dining Salons</a>
+                    <a href="#spice-reservation-demo" id="spice-nav-cta" class="tactile-control px-4 py-2 min-h-[44px] rounded-full text-xs font-semibold bg-[#C24628] text-white hover:bg-[#D95332] transition-colors shadow-xs inline-flex items-center justify-center gap-1">
+                        Sample Seating UX &rarr;
                     </a>
                     <span class="px-2.5 py-0.5 rounded-full text-[9px] uppercase tracking-wider font-semibold bg-[#C24628]/25 text-[#E59124] border border-[#C24628]/40">Concept</span>
                 </div>
             </div>
 
-            <!-- 2. Spice Hero Stage: Sensory Feast & Radiating Artwork -->
+            <!-- 2. Spice Hero Stage: Sensory Atmosphere & Radiating Ember Art -->
             <div class="p-6 sm:p-10 lg:p-12 relative z-10">
                 
                 <!-- Curatorial Design Lens Overlay Layer -->
@@ -676,7 +757,7 @@ function renderSpiceWorld() {
                             <span>LENS: SENSORY HOSPITALITY TYPOGRAPHY</span>
                         </div>
                         <div class="border border-dashed border-[#E59124] p-1.5 sm:p-2 rounded-lg bg-[#22070E]/95 text-[9px] sm:text-[10px] text-[#FAF2EA] font-mono">
-                            <span>[ATMOSPHERIC EMOTION: Radial Warmth with Layered Tasting Narratives]</span>
+                            <span>[SAMPLE EVENING MENU &amp; SENSORY HOSPITALITY EXPERIENCE]</span>
                         </div>
                     </div>
                 </div>
@@ -687,7 +768,7 @@ function renderSpiceWorld() {
                     <div class="lg:col-span-7">
                         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C24628]/25 text-[#E59124] text-[10px] font-semibold tracking-wider uppercase mb-4 sm:mb-5 border border-[#C24628]/40">
                             <span class="w-1.5 h-1.5 rounded-full bg-[#E59124] animate-ping"></span>
-                            <span>SIGNATURE DESIGN CONCEPT · REGIONAL CUISINE</span>
+                            <span>SIGNATURE WEBSITE CONCEPT · HOSPITALITY DIGITAL ATELIER</span>
                         </div>
 
                         <h3 class="font-serif text-3xl sm:text-5xl font-normal tracking-tight text-[#FAF2EA] leading-[1.12] max-w-xl mb-4 sm:mb-6">
@@ -695,34 +776,34 @@ function renderSpiceWorld() {
                         </h3>
 
                         <p class="text-xs sm:text-base text-[#DFBEB4] font-normal leading-relaxed max-w-lg mb-6 sm:mb-8">
-                            Elevating regional Indian recipes into an immersive sequenced dining journey. Wood-fired small plates, slow-simmered heritage curries, and botanical confections crafted for intimate evening dinner seatings.
+                            A Velora signature website concept demonstrating how fine dining establishments replace clunky PDF menus, evoke sensory culinary warmth, and capture direct guest inquiries through unhurried typography.
                         </p>
 
-                        <!-- Dual CTAs -->
+                        <!-- Dual Action CTAs -->
                         <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-                            <a href="#spice-reservation-section" id="spice-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold tracking-wider hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-2">
-                                <span>Inquire for Evening Dining</span>
+                            <a href="#spice-menu" id="spice-primary-cta" class="tactile-control px-6 py-3 rounded-full bg-[#C24628] text-[#FAF2EA] text-xs font-semibold tracking-wider hover:bg-[#D95332] transition-colors shadow-sm inline-flex items-center gap-2">
+                                <span>View Sample Menu Direction</span>
+                                <span>&darr;</span>
+                            </a>
+                            <a href="https://wa.me/917303733735?text=Hello%20Velora%20Digital%2C%20I%20would%20like%20to%20discuss%20a%20hospitality%20website%20concept." target="_blank" rel="noopener noreferrer" class="tactile-control px-5 py-3 rounded-full bg-[#360C17] border border-[#521624] text-[#E59124] text-xs font-semibold tracking-wider hover:bg-[#521624] transition-colors inline-flex items-center gap-2">
+                                <span>Discuss Hospitality Web Design</span>
                                 <span>&rarr;</span>
                             </a>
-                            <button type="button" id="spice-interaction-trigger" class="tactile-control px-5 py-3 rounded-full bg-[#360C17] border border-[#521624] text-[#E59124] text-xs font-semibold tracking-wider hover:bg-[#521624] transition-colors flex items-center gap-2">
-                                <span class="btn-label">Explore Tasting Sequences</span>
-                                <span class="interaction-arrow inline-block transition-transform duration-300">&darr;</span>
-                            </button>
                         </div>
 
                         <!-- Dining Details Strip -->
                         <div class="flex items-center gap-4 sm:gap-6 pt-2 border-t border-[#521624] text-[10px] sm:text-[11px] text-[#DFBEB4]">
-                            <span>Evening Dinner Service</span>
-                            <span>Intimate Dining Salons</span>
-                            <span class="hidden sm:inline">Advance Reservations Recommended</span>
+                            <span>Sample Menu Exploration</span>
+                            <span>Atmospheric Storytelling</span>
+                            <span class="hidden sm:inline">Frictionless Mobile Reservations</span>
                         </div>
                     </div>
 
                     <!-- Right: Concentric Ember & Botanical Spice SVG Composition -->
                     <div class="lg:col-span-5 bg-[#360C17]/80 p-6 rounded-2xl border border-[#521624] relative overflow-hidden flex flex-col items-center justify-center">
                         <div class="w-full flex items-center justify-between text-[10px] font-mono text-[#DFBEB4] mb-3 pb-2 border-b border-[#521624]">
-                            <span>HEARTH ROTATION SPEC</span>
-                            <span id="spice-fig-label" class="text-[#E59124] font-bold">[ACT I // THE HEARTH]</span>
+                            <span>HEARTH STUDY SPEC</span>
+                            <span id="spice-fig-label" class="text-[#E59124] font-bold">[HEARTH STUDY // THERMAL EMBERS]</span>
                         </div>
                         <div class="w-48 sm:w-56 h-48 sm:h-56 relative flex items-center justify-center">
                             <svg viewBox="0 0 200 200" class="w-full h-full">
@@ -751,149 +832,234 @@ function renderSpiceWorld() {
                 </div>
             </div>
 
-            <!-- 3. The Hearth Atmosphere & Sensory Radiance -->
-            <div id="spice-hearth-section" class="px-6 sm:px-10 py-10 bg-[#1C060C] border-t border-[#521624]">
+            <!-- 3. The Evening Tasting Menu (Printed Typography Layout with Course Filter) -->
+            <div id="spice-menu" class="spice-printed-menu px-6 sm:px-10 py-10 bg-[#1C060C] border-t border-[#521624]">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 pb-2 border-b border-[#521624]">
+                    <div>
+                        <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block">SAMPLE MENU · CONCEPT ONLY</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-normal text-white">Sample Evening Menu &amp; Sensory Hospitality Experience</h4>
+                    </div>
+                    <span class="text-[10px] font-mono text-[#DFBEB4]">[RESPONSIVE HTML MENU // ZERO PDF DOWNLOADS]</span>
+                </div>
+
+                <!-- Course Filter Bar -->
+                <div class="flex flex-wrap items-center gap-2 mb-8" role="toolbar" aria-label="Course Filter">
+                    <button type="button" class="spice-menu-filter-btn spice-filter-btn active tactile-control px-4 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold transition-all bg-[#C24628] text-[#FAF2EA] border border-[#C24628]" data-filter="all">
+                        All Courses
+                    </button>
+                    <button type="button" class="spice-menu-filter-btn spice-filter-btn tactile-control px-4 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold transition-all bg-[#260810] text-[#DFBEB4] hover:text-white border border-[#521624]" data-filter="hearth">
+                        Hearth Course
+                    </button>
+                    <button type="button" class="spice-menu-filter-btn spice-filter-btn tactile-control px-4 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold transition-all bg-[#260810] text-[#DFBEB4] hover:text-white border border-[#521624]" data-filter="slow-cook">
+                        Regional Slow Cook
+                    </button>
+                    <button type="button" class="spice-menu-filter-btn spice-filter-btn tactile-control px-4 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold transition-all bg-[#260810] text-[#DFBEB4] hover:text-white border border-[#521624]" data-filter="botanical">
+                        Botanical
+                    </button>
+                    <button type="button" class="spice-menu-filter-btn spice-filter-btn tactile-control px-4 py-2 min-h-[44px] inline-flex items-center justify-center rounded-full text-xs font-semibold transition-all bg-[#260810] text-[#DFBEB4] hover:text-white border border-[#521624]" data-filter="dessert">
+                        Dessert
+                    </button>
+                </div>
+
+                <!-- Menu Items List -->
+                <div id="spice-menu-items" class="space-y-6 max-w-4xl">
+
+                    <!-- Item 1: Hearth -->
+                    <div class="spice-menu-item p-5 rounded-xl bg-[#260810] border border-[#521624] transition-all duration-300" data-course="hearth">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+                            <h5 class="font-serif text-lg text-[#FAF2EA]">Fire-Roasted Small Plates</h5>
+                            <span class="text-xs font-serif italic text-[#E59124]">Sample Course · Fire-Roasted Breads &amp; Hearth Roots</span>
+                        </div>
+                        <p class="text-xs text-[#DFBEB4] leading-relaxed mb-3">
+                            Demonstrating menu typography for fire-roasted flatbreads and tempered seasonal vegetables touched by embers. Includes allergen and dietary notations with editorial clarity.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3 text-[10px] font-mono text-[#E59124]">
+                            <span>[VEGETARIAN / GLUTEN-FREE NOTE]</span>
+                            <span>[HEARTH ROASTED]</span>
+                            <span>[STONE-TEMPERED SEEDS]</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Slow Cook -->
+                    <div class="spice-menu-item p-5 rounded-xl bg-[#260810] border border-[#521624] transition-all duration-300" data-course="slow-cook">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+                            <h5 class="font-serif text-lg text-[#FAF2EA]">Low-Ember Braised Heritage</h5>
+                            <span class="text-xs font-serif italic text-[#E59124]">Sample Course · Copper Vessel Simmer</span>
+                        </div>
+                        <p class="text-xs text-[#DFBEB4] leading-relaxed mb-3">
+                            Demonstrating presentation of low-ember copper braises and stone-ground aromatic sauces. Shows how rich spice profiles and cooking durations are articulated elegantly.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3 text-[10px] font-mono text-[#E59124]">
+                            <span>[STONE-GROUND SPICES]</span>
+                            <span>[LOW-EMBER BRAISE]</span>
+                            <span>[SEASONAL AROMATICS]</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Botanical -->
+                    <div class="spice-menu-item p-5 rounded-xl bg-[#260810] border border-[#521624] transition-all duration-300" data-course="botanical">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+                            <h5 class="font-serif text-lg text-[#FAF2EA]">Wild Botanical Infusion &amp; Greens</h5>
+                            <span class="text-xs font-serif italic text-[#E59124]">Sample Course · Cold-Pressed Tempering</span>
+                        </div>
+                        <p class="text-xs text-[#DFBEB4] leading-relaxed mb-3">
+                            Demonstrating presentation of wild herb infusions, cool emulsified dressings, and fresh market greens. Focuses on seasonal harvest freshness.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3 text-[10px] font-mono text-[#E59124]">
+                            <span>[SEASONAL HARVEST]</span>
+                            <span>[COLD-PRESSED OILS]</span>
+                            <span>[HERBAL EMULSION]</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Slow Cook (Shared) -->
+                    <div class="spice-menu-item p-5 rounded-xl bg-[#260810] border border-[#521624] transition-all duration-300" data-course="slow-cook">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+                            <h5 class="font-serif text-lg text-[#FAF2EA]">Shared Hearth Table Platter</h5>
+                            <span class="text-xs font-serif italic text-[#E59124]">Sample Course · Family-Style Service</span>
+                        </div>
+                        <p class="text-xs text-[#DFBEB4] leading-relaxed mb-3">
+                            Demonstrating digital layout for family-style hearth centerpieces and stone-ground accompaniments. Highlights communal dining options.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3 text-[10px] font-mono text-[#E59124]">
+                            <span>[COMMUNAL SERVICE]</span>
+                            <span>[HEARTH GRILLED]</span>
+                            <span>[STONE ACCOMPANIMENTS]</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Dessert -->
+                    <div class="spice-menu-item p-5 rounded-xl bg-[#260810] border border-[#521624] transition-all duration-300" data-course="dessert">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+                            <h5 class="font-serif text-lg text-[#FAF2EA]">Cardamom Chilled Confection</h5>
+                            <span class="text-xs font-serif italic text-[#E59124]">Sample Course · Chilled Stone Well</span>
+                        </div>
+                        <p class="text-xs text-[#DFBEB4] leading-relaxed mb-3">
+                            Demonstrating presentation of chilled cardamom confections, roasted nuts, and delicate botanical infusions. Illustrates finish-course dessert styling.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3 text-[10px] font-mono text-[#E59124]">
+                            <span>[BOTANICAL INFUSION]</span>
+                            <span>[HAND-CHURNED]</span>
+                            <span>[ROASTED PISTACHIO]</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-[#521624] text-[10px] font-mono text-[#DFBEB4] flex flex-wrap items-center justify-between gap-2">
+                    <span>[HTML RESTAURANT TYPOGRAPHY // ZERO PDF FRICTION // RESPONSIVE TEXT]</span>
+                    <span class="text-[#E59124]">VELORA HOSPITALITY SHOWCASE</span>
+                </div>
+            </div>
+
+            <!-- 4. The Hearth Atmosphere & Storytelling Narrative -->
+            <div id="spice-hearth" class="px-6 sm:px-10 py-10 bg-[#22070E] border-t border-[#521624]">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                     <div class="lg:col-span-6">
-                        <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold block mb-2">The Hearth Philosophy</span>
+                        <span class="text-[10px] uppercase tracking-widest text-[#E59124] font-semibold block mb-2">CULINARY NARRATIVE · DIGITAL ATMOSPHERE</span>
                         <h4 class="font-serif text-2xl sm:text-3xl font-normal text-white leading-tight mb-4">
-                            Cooking by Fire, Iron &amp; Slow-Tempered Spices.
+                            Evoking Taste, Smoke &amp; Fire Through Digital Typography.
                         </h4>
                         <p class="text-xs sm:text-sm text-[#DFBEB4] leading-relaxed mb-4">
-                            Centred around an open wood-fired hearth and seasoned iron cookware, our kitchen celebrates the ancient culinary balance of intense direct flame and patient ember simmering.
+                            Centred around an open wood-fired hearth and seasoned iron cookware, a restaurant website should transport guests before they ever step into the dining room.
                         </p>
                         <p class="text-xs sm:text-sm text-[#DFBEB4] leading-relaxed">
-                            We work exclusively with seasonal harvests, cold-pressed oils, and heritage spices pounded in stone mortars just moments before cooking. Each evening tasting journey is paced to guide guests through evolving aromas of smoke, earth, and floral warmth.
+                            By pairing rich tactile warm palettes (terracotta, charred burgundy, saffron gold) with editorial culinary prose, Velora demonstrates how hospitality websites replace clinical SaaS card grids with authentic sensory warmth.
                         </p>
                     </div>
-                    <div class="lg:col-span-6 bg-[#260810] p-6 sm:p-7 rounded-2xl border border-[#521624]">
+                    <div class="lg:col-span-6 bg-[#2D0913] p-6 sm:p-7 rounded-2xl border border-[#521624]">
                         <span class="text-[10px] uppercase font-mono tracking-widest text-[#E59124] block mb-3">CULINARY PILLARS</span>
                         <div class="space-y-4 text-xs text-[#DFBEB4]">
                             <div class="pb-3 border-b border-[#521624]/60">
-                                <div class="font-semibold text-[#FAF2EA] mb-1">Direct Wood Charcoal Hearth</div>
-                                <p class="leading-relaxed">High-heat cast iron searing to caramelize natural sugars without sacrificing freshness.</p>
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Direct Flame &amp; Cast Iron</div>
+                                <p class="leading-relaxed">How high-temperature cooking is communicated with tactile imagery and editorial typography.</p>
                             </div>
                             <div class="pb-3 border-b border-[#521624]/60">
-                                <div class="font-semibold text-[#FAF2EA] mb-1">Slow Heavy-Copper Simmering</div>
-                                <p class="leading-relaxed">Gentle low-ember simmering allowing whole spices to release essential oils over hours.</p>
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Slow-Tempered Spices</div>
+                                <p class="leading-relaxed">How the provenance of cumin, mustard, and stone-pounded aromatics builds guest anticipation.</p>
                             </div>
                             <div>
-                                <div class="font-semibold text-[#FAF2EA] mb-1">Stone-Pounded Tempering</div>
-                                <p class="leading-relaxed">Freshly toasted cumin, mustard seed, and aromatics bloomed in small batches for peak vibrance.</p>
+                                <div class="font-semibold text-[#FAF2EA] mb-1">Unhurried Table Cadence</div>
+                                <p class="leading-relaxed">How pacing and dining salon atmosphere are translated into digital pacing.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 4. Interactive Tasting Sequence Journey -->
-            <div id="spice-tasting-section" class="px-6 sm:px-10 py-6 bg-[#22070E] border-t border-[#521624] relative z-10">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                    <div>
-                        <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block">Sensory Tasting Sequence</span>
-                        <h4 class="font-serif text-lg sm:text-xl font-normal text-white">Select a Course to Reveal Regional Culinary Notes &amp; Pairings</h4>
-                    </div>
-                    <span id="spice-course-status" class="text-[10px] font-mono text-[#E59124] bg-[#E59124]/10 px-2.5 py-1 rounded-full border border-[#E59124]/30 self-start sm:self-auto">
-                        [COURSE 01 // HEARTH SMALL PLATES]
-                    </span>
-                </div>
-
-                <!-- 3 Sequence Tabs -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" role="tablist" aria-label="Tasting Sequences">
-                    <button type="button" id="spice-tab-seq1" class="spice-sequence-tab active tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-[#360C17] border-2 border-[#C24628]">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#E59124] block mb-1">Act I</span>
-                        <span class="text-sm font-semibold text-[#FAF2EA] block">The Hearth &amp; Small Plates</span>
-                        <p class="text-[11px] text-[#DFBEB4] mt-1 leading-normal">Fire-roasted heritage grains, seasonal tempered greens, and aromatic herbs.</p>
-                    </button>
-                    <button type="button" id="spice-tab-seq2" class="spice-sequence-tab tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-[#260810] hover:bg-[#360C17] border border-[#521624]">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#E59124] block mb-1">Act II</span>
-                        <span class="text-sm font-semibold text-[#FAF2EA] block">Slow-Braised Heritage</span>
-                        <p class="text-[11px] text-[#DFBEB4] mt-1 leading-normal">Tempered simmering broths, stone-ground regional spice blends, and artisan breads.</p>
-                    </button>
-                    <button type="button" id="spice-tab-seq3" class="spice-sequence-tab tactile-control p-4 rounded-xl text-left transition-all duration-300 bg-[#260810] hover:bg-[#360C17] border border-[#521624]">
-                        <span class="text-[9px] font-bold uppercase tracking-wider text-[#E59124] block mb-1">Act III</span>
-                        <span class="text-sm font-semibold text-[#FAF2EA] block">Botanical Confections</span>
-                        <p class="text-[11px] text-[#DFBEB4] mt-1 leading-normal">Chilled cardamom confections, roasted nuts, and delicate botanical infusions.</p>
-                    </button>
-                </div>
-
-                <!-- Dynamic Gastronomic Detail Card -->
-                <div id="spice-tasting-detail" class="mt-4 p-4 rounded-xl bg-[#260810] border border-[#521624]">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#521624]">
-                        <span class="text-xs font-serif italic text-[#E59124]">CULINARY FOCUS: DIRECT CHARCOAL EMBERS</span>
-                        <span class="text-[10px] font-mono text-[#DFBEB4]">TEMPERING: WHOLE CUMIN &amp; ROCK SALT</span>
-                    </div>
-                    <p class="text-xs text-[#FAF2EA] leading-relaxed mb-3">
-                        Ingredients touch seasoned iron platters over slow embers. Smoky sweetness from caramelizing grains is balanced with crushed black mustard seed, hand-picked curry leaves, and a cool tamarind reduction.
+            <!-- 5. Hospitality Spaces & Private Salons Note -->
+            <div id="spice-spaces" class="spice-hospitality-spaces px-6 sm:px-10 py-8 bg-[#1C060C] border-t border-[#521624]">
+                <div class="max-w-4xl">
+                    <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">HOSPITALITY SPACES · CONCEPTUAL PLANNING</span>
+                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-2">Designing for High-Cover Evenings &amp; Private Gathering Salons</h5>
+                    <p class="text-xs text-[#DFBEB4] leading-relaxed mb-6">
+                        Fine dining hospitality websites require dedicated presentation of private dining salons, buyouts, and sensory spatial layouts. Clear visual cues convey capacity expectations and acoustic intimacy without generic stock photography.
                     </p>
-                    <div class="flex flex-wrap items-center gap-4 text-[10px] text-[#DFBEB4]">
-                        <span>· Pairing: Smoked Saffron Infusion</span>
-                        <span>· Seasoning: Stone-Pounded Dry Spices</span>
-                        <span>· Service: Immediate Fireside Plating</span>
-                    </div>
-                </div>
-            </div>
 
-            <!-- 5. Culinary Atelier Highlights Menu -->
-            <div id="spice-menu-section" class="px-6 sm:px-10 py-8 border-t border-[#521624] bg-[#1C060C]">
-                <div class="flex items-center justify-between mb-6 pb-2 border-b border-[#521624]">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#E59124]">Regional Culinary Highlights</span>
-                    <span class="text-[11px] text-[#DFBEB4]">Authentic Heritage Cooking</span>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="p-5 rounded-xl bg-[#360C17] border border-[#521624] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] font-serif italic text-[#E59124] block mb-1">Wood-Fired Hearth</span>
-                            <h5 class="font-serif text-base text-[#FAF2EA] mb-2">Hearth-Roasted Small Plates</h5>
-                            <p class="text-xs text-[#DFBEB4] leading-relaxed mb-4">Tempered with cumin seed and mineral salt, served with chilled tamarind reduction.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-xl bg-[#260810] border border-[#521624]">
+                            <span class="text-[10px] font-mono text-[#E59124] block mb-1">[SPACE 01 // MAIN DINING]</span>
+                            <h6 class="font-serif text-base text-[#FAF2EA] mb-1">Main Hearth Dining Room</h6>
+                            <p class="text-xs text-[#DFBEB4] leading-relaxed">Acoustic baffles, open kitchen sightlines, and communal banquet seating.</p>
                         </div>
-                        <div class="pt-3 border-t border-[#521624] text-[11px] text-[#E59124]">
-                            Technique: Direct Charcoal Embers
-                        </div>
-                    </div>
-                    <div class="p-5 rounded-xl bg-[#360C17] border border-[#521624] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] font-serif italic text-[#E59124] block mb-1">Copper Vessel Braise</span>
-                            <h5 class="font-serif text-base text-[#FAF2EA] mb-2">Simmered Regional Gravy</h5>
-                            <p class="text-xs text-[#DFBEB4] leading-relaxed mb-4">Gentle low-flame simmer with cracked peppercorns, star anise, and fresh ginger slivers.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#521624] text-[11px] text-[#E59124]">
-                            Technique: Slow Low-Flame Copper
-                        </div>
-                    </div>
-                    <div class="p-5 rounded-xl bg-[#360C17] border border-[#521624] flex flex-col justify-between">
-                        <div>
-                            <span class="text-[10px] font-serif italic text-[#E59124] block mb-1">Botanical Infusion</span>
-                            <h5 class="font-serif text-base text-[#FAF2EA] mb-2">Cardamom Chilled Confection</h5>
-                            <p class="text-xs text-[#DFBEB4] leading-relaxed mb-4">Crafted fresh daily with crushed green cardamom pods, toasted pistachios, and saffron veil.</p>
-                        </div>
-                        <div class="pt-3 border-t border-[#521624] text-[11px] text-[#E59124]">
-                            Technique: Hand-Churned Ice Well
+                        <div class="p-5 rounded-xl bg-[#260810] border border-[#521624]">
+                            <span class="text-[10px] font-mono text-[#E59124] block mb-1">[SPACE 02 // INTIMATE SALON]</span>
+                            <h6 class="font-serif text-base text-[#FAF2EA] mb-1">Private Fireside Salon</h6>
+                            <p class="text-xs text-[#DFBEB4] leading-relaxed">Dedicated hearth service, bespoke seasonal tasting flights, and secluded entry.</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 6. Private Dining & Salons Note -->
-            <div class="px-6 sm:px-10 py-6 bg-[#22070E] border-t border-[#521624]">
-                <div class="p-5 rounded-xl bg-[#2D0913] border border-[#521624] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">Private Dining &amp; Intimate Salons</span>
-                        <h6 class="font-serif text-base text-[#FAF2EA] mb-1">Curated Gatherings for up to 14 Guests</h6>
-                        <p class="text-xs text-[#DFBEB4]">Dedicated private hearth service, bespoke seasonal tasting flights, and personalized pairings.</p>
-                    </div>
-                    <div class="text-xs font-mono text-[#E59124] shrink-0">
-                        [ADVANCE RESERVATION REQUIRED]
+            <!-- 6. Sample Reservation UX Demo (Concept Interaction) -->
+            <div id="spice-reservation-demo" class="spice-reservation-demo px-6 sm:px-10 py-8 bg-[#22070E] border-t border-[#521624]">
+                <div class="max-w-2xl">
+                    <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-bold block mb-1">CONCEPT INTERACTION · NOT A LIVE BOOKING</span>
+                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-2">Sample Table Inquiry &amp; Seating UX</h5>
+                    <p class="text-xs text-[#DFBEB4] mb-5">
+                        Experience how modern restaurants streamline party sizing and seating preferences without third-party portal lock-in.
+                    </p>
+
+                    <div class="bg-[#2D0913] p-5 sm:p-6 rounded-2xl border border-[#521624] space-y-4 shadow-xs">
+                        <div>
+                            <label class="text-[11px] font-bold text-[#FAF2EA] uppercase tracking-wider block mb-2">1. Select Party Size</label>
+                            <div class="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Sample Party Size">
+                                <button type="button" class="spice-party-btn active tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#C24628] text-white transition-colors" data-value="2 Guests">2 Guests</button>
+                                <button type="button" class="spice-party-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#1C060C] text-[#DFBEB4] border border-[#521624] hover:bg-[#360C17] transition-colors" data-value="4 Guests">4 Guests</button>
+                                <button type="button" class="spice-party-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#1C060C] text-[#DFBEB4] border border-[#521624] hover:bg-[#360C17] transition-colors" data-value="6 Guests">6 Guests</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="text-[11px] font-bold text-[#FAF2EA] uppercase tracking-wider block mb-2">2. Preferred Seating Window</label>
+                            <div class="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Sample Seating Window">
+                                <button type="button" class="spice-slot-btn active tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#C24628] text-white transition-colors" data-value="Early Seating">Early Seating</button>
+                                <button type="button" class="spice-slot-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#1C060C] text-[#DFBEB4] border border-[#521624] hover:bg-[#360C17] transition-colors" data-value="Main Dinner">Main Dinner</button>
+                                <button type="button" class="spice-slot-btn tactile-control p-2.5 min-h-[44px] flex items-center justify-center rounded-lg text-xs font-semibold text-center bg-[#1C060C] text-[#DFBEB4] border border-[#521624] hover:bg-[#360C17] transition-colors" data-value="Late Evening">Late Evening</button>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 flex items-center justify-between border-t border-[#521624]">
+                            <span id="spice-demo-status" class="text-[11px] font-mono text-[#E59124]">
+                                [SAMPLE SELECTION: 2 Guests · Early Seating]
+                            </span>
+                            <button type="button" id="spice-test-booking-btn" class="tactile-control px-4 py-2 rounded-full bg-[#C24628] text-white text-xs font-semibold hover:bg-[#D95332] transition-colors">
+                                Test Reservation Flow
+                            </button>
+                        </div>
+
+                        <div id="spice-demo-feedback" class="hidden p-3 rounded-xl bg-[#360C17] text-xs text-[#E59124] font-medium border border-[#521624]">
+                            In a live client deployment, this interface would connect to the restaurant's configured reservation or guest enquiry workflow.
+                        </div>
                     </div>
                 </div>
             </div>
 
             <!-- 7. Table Reservation Conversion & Honest Concept Framing -->
-            <div id="spice-reservation-section" class="px-6 sm:px-10 py-8 bg-[#360C17] border-t border-[#521624] flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div id="spice-commission-section" class="px-6 sm:px-10 py-8 bg-[#360C17] border-t border-[#521624] flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div>
-                    <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">Velora Signature Design Concept</span>
-                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-1">Experience Atmospheric Hospitality Digital Design</h5>
+                    <span class="text-[9px] uppercase tracking-widest text-[#E59124] font-semibold block mb-1">VELORA SIGNATURE DESIGN CONCEPT</span>
+                    <h5 class="font-serif text-xl sm:text-2xl font-normal text-white mb-1">Elevate Your Restaurant&#39;s Digital Experience</h5>
                     <p class="text-xs text-[#DFBEB4] max-w-lg">
                         The Spice Room is a culinary web concept crafted by Velora Digital demonstrating atmospheric, high-conversion digital experiences for fine dining and boutique restaurants.
                     </p>
@@ -943,13 +1109,13 @@ function renderSpatialExhibition() {
                 </div>
                 <!-- Horizontal Fast-Switch Rail -->
                 <div class="grid grid-cols-3 gap-1.5 p-1 bg-white/80 backdrop-blur-md rounded-xl border border-slate-200/90 shadow-2xs" role="tablist" aria-label="Mobile World Switcher">
-                    <button type="button" id="mobile-btn-world-aurora" class="tactile-control mobile-tab-btn active py-2 px-1 rounded-lg text-center text-[11px] font-bold transition-all bg-slate-900 text-white shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="true">
+                    <button type="button" id="mobile-btn-world-aurora" class="tactile-control mobile-tab-btn active py-2.5 px-1 min-h-[44px] flex items-center justify-center rounded-lg text-center text-[11px] font-bold transition-all bg-slate-900 text-white shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="true">
                         01 Aurora
                     </button>
-                    <button type="button" id="mobile-btn-world-aarav" class="tactile-control mobile-tab-btn py-2 px-1 rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="false">
+                    <button type="button" id="mobile-btn-world-aarav" class="tactile-control mobile-tab-btn py-2.5 px-1 min-h-[44px] flex items-center justify-center rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="false">
                         02 Aarav
                     </button>
-                    <button type="button" id="mobile-btn-world-spice" class="tactile-control mobile-tab-btn py-2 px-1 rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="false">
+                    <button type="button" id="mobile-btn-world-spice" class="tactile-control mobile-tab-btn py-2.5 px-1 min-h-[44px] flex items-center justify-center rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600" role="tab" aria-selected="false">
                         03 Spice
                     </button>
                 </div>
@@ -1462,76 +1628,9 @@ function renderModernExperience(currentPath) {
                 }
             }
 
-            /* Specimen Native Interactive States (Trigger Interaction Transformations) */
-            /* 1. Aurora Botanical Clinical Harmony Transformation */
-            #world-aurora.specimen-interactive-active #aurora-botanical-art {
-                transform: scale(1.15) rotate(8deg) translate(3%, -2%);
-                opacity: 0.72;
-            }
-            #world-aurora.specimen-interactive-active #aurora-pillar-1 {
-                transform: translateY(-6px);
-                border-color: #2D5A46;
-                background-color: #E4EDE6;
-                box-shadow: 0 12px 24px -6px rgba(45, 90, 70, 0.22);
-            }
-            #world-aurora.specimen-interactive-active #aurora-pillar-2 {
-                transform: translateY(-2px);
-                border-color: #C88A75;
-                background-color: #F4EBE8;
-                box-shadow: 0 12px 24px -6px rgba(200, 138, 117, 0.22);
-            }
-            #world-aurora.specimen-interactive-active #aurora-pillar-3 {
-                transform: translateY(2px);
-                border-color: #2D5A46;
-                background-color: #E4EDE6;
-                box-shadow: 0 12px 24px -6px rgba(45, 90, 70, 0.22);
-            }
-            #world-aurora.specimen-interactive-active #aurora-interactive-status {
-                max-height: 48px;
-                opacity: 1;
-            }
-
-            /* 2. Aarav Monumental Architectural Transformation */
-            #world-aarav.specimen-interactive-active #aarav-elevation-poly {
-                transform: translateY(-16px);
-            }
-            #world-aarav.specimen-interactive-active #aarav-spec-boxes > div {
-                border-color: #D4A853;
-                background-color: #1E3048;
-                transform: translateY(-3px);
-            }
-            #world-aarav.specimen-interactive-active #aarav-grid-bg {
-                opacity: 0.35;
-                transform: scale(1.03);
-            }
-            #world-aarav.specimen-interactive-active #aarav-interactive-status {
-                max-height: 48px;
-                opacity: 1;
-            }
-
-            /* 3. Spice Sensory Layered Transformation */
-            #world-spice.specimen-interactive-active #spice-layer-1 {
-                transform: translateY(-8px) scale(1.02);
-                border-color: #E59124;
-                background-color: #521624;
-            }
-            #world-spice.specimen-interactive-active #spice-layer-2 {
-                transform: translateY(-2px);
-                border-color: #C24628;
-                background-color: #3D0E1A;
-            }
-            #world-spice.specimen-interactive-active #spice-layer-3 {
-                transform: translateY(4px) scale(0.99);
-                border-color: #E59124;
-                background-color: #521624;
-            }
-            #world-spice.specimen-interactive-active .spice-ambient-halo {
-                transform: scale(1.25);
-                opacity: 0.45;
-            }
-            #world-spice.specimen-interactive-active #spice-interactive-status {
-                max-height: 48px;
-                opacity: 1;
+            /* High-legibility Tabular Numerics */
+            .font-mono {
+                font-variant-numeric: tabular-nums;
             }
 
             /* Lower Sections Spatial Reveals */
@@ -1553,14 +1652,7 @@ function renderModernExperience(currentPath) {
                 transform: translateY(-2px);
             }
 
-            /* High-legibility Tabular Numerics */
-            .font-mono {
-                font-variant-numeric: tabular-nums;
-            }
-
-            /* Reduced Motion Accessibility Respect */
-            
-            /* Modern V8 Specimen Distinct Motion Systems */
+            /* Modern V9 Specimen Distinct Motion Systems */
             /* Aurora Organic Breathing */
             @keyframes auroraBreathe {
                 0%, 100% { transform: scale(1) rotate(0deg); }
@@ -1590,23 +1682,69 @@ function renderModernExperience(currentPath) {
                 transform-origin: 100px 100px;
             }
 
-            /* Specimen Interactive Tabs Active States */
-            .aurora-approach-tab.active {
+            /* Aurora Care Content Accordion */
+            .aurora-accordion-item.active {
                 border-color: #2D5A46 !important;
-                background-color: #FFFFFF !important;
-                box-shadow: 0 4px 12px -2px rgba(45, 90, 70, 0.15);
+                box-shadow: 0 4px 14px -2px rgba(45, 90, 70, 0.12);
             }
-            .aarav-explorer-tab.active {
-                border-color: #D4A853 !important;
-                background-color: #1E3048 !important;
-                box-shadow: 0 4px 12px -2px rgba(212, 168, 83, 0.2);
-            }
-            .spice-sequence-tab.active {
-                border-color: #C24628 !important;
-                background-color: #360C17 !important;
-                box-shadow: 0 4px 12px -2px rgba(194, 70, 40, 0.3);
+            .aurora-accordion-item.active .aurora-chevron {
+                transform: rotate(180deg);
             }
 
+            /* Aarav Typology & Dossier Tabs */
+            .aarav-typology-tab.active {
+                border-color: #D4A853 !important;
+                background-color: #142236 !important;
+                box-shadow: 0 4px 12px -2px rgba(212, 168, 83, 0.2);
+            }
+            .aarav-dossier-tab.active {
+                border-color: #D4A853 !important;
+                background-color: #142236 !important;
+                box-shadow: 0 4px 12px -2px rgba(212, 168, 83, 0.2);
+            }
+
+            /* Spice Printed Menu Filter & Reservations */
+            .spice-menu-filter-btn.active {
+                background-color: #C24628 !important;
+                color: #FAF2EA !important;
+                border-color: #C24628 !important;
+            }
+            .spice-menu-item.hidden-filter {
+                display: none !important;
+            }
+
+            /* Auxiliary Mobile Interactive Hit Areas (44px touch ergonomics) */
+            .mobile-tab-btn {
+                min-height: 44px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .spice-menu-filter-btn,
+            .spice-filter-btn {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .aurora-window-btn,
+            .aurora-concern-btn,
+            .spice-party-btn,
+            .spice-slot-btn {
+                min-height: 44px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            #spice-nav-cta,
+            #aurora-nav-cta {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            /* Reduced Motion Accessibility Respect */
             @media (prefers-reduced-motion: reduce) {
                 .aurora-hero-visual svg,
                 #aarav-grid-bg,
@@ -1617,9 +1755,7 @@ function renderModernExperience(currentPath) {
                     transition: none !important;
                     transform: none !important;
                 }
-            }
 
-@media (prefers-reduced-motion: reduce) {
                 .website-world,
                 .transition-all,
                 .transition-colors,
@@ -1627,23 +1763,10 @@ function renderModernExperience(currentPath) {
                 .tactile-control,
                 .spatial-reveal-item,
                 .pricing-tier-card,
-                .aurora-pillar,
-                .spice-layer {
+                .aurora-accordion-item,
+                .spice-menu-item {
                     transition-duration: 0.01ms !important;
                     animation-duration: 0.01ms !important;
-                    transform: none !important;
-                }
-                #world-aurora.specimen-interactive-active #aurora-botanical-art,
-                #world-aurora.specimen-interactive-active #aurora-pillar-1,
-                #world-aurora.specimen-interactive-active #aurora-pillar-2,
-                #world-aurora.specimen-interactive-active #aurora-pillar-3,
-                #world-aarav.specimen-interactive-active #aarav-elevation-poly,
-                #world-aarav.specimen-interactive-active #aarav-spec-boxes > div,
-                #world-aarav.specimen-interactive-active #aarav-grid-bg,
-                #world-spice.specimen-interactive-active #spice-layer-1,
-                #world-spice.specimen-interactive-active #spice-layer-2,
-                #world-spice.specimen-interactive-active #spice-layer-3,
-                #world-spice.specimen-interactive-active .spice-ambient-halo {
                     transform: none !important;
                 }
             }
@@ -1729,9 +1852,9 @@ function renderModernExperience(currentPath) {
                         if (mTab) {
                             mTab.setAttribute('aria-selected', String(isActive));
                             if (isActive) {
-                                mTab.className = 'tactile-control mobile-tab-btn active py-2 px-1 rounded-lg text-center text-[11px] font-bold transition-all bg-slate-900 text-white shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600';
+                                mTab.className = 'tactile-control mobile-tab-btn active py-2.5 px-1 min-h-[44px] flex items-center justify-center rounded-lg text-center text-[11px] font-bold transition-all bg-slate-900 text-white shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600';
                             } else {
-                                mTab.className = 'tactile-control mobile-tab-btn py-2 px-1 rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600';
+                                mTab.className = 'tactile-control mobile-tab-btn py-2.5 px-1 min-h-[44px] flex items-center justify-center rounded-lg text-center text-[11px] font-bold transition-all text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600';
                             }
                         }
                     });
@@ -1746,34 +1869,13 @@ function renderModernExperience(currentPath) {
                 function resetWorldInteraction(worldKey) {
                     const worldEl = worlds[worldKey];
                     if (!worldEl) return;
-                    worldEl.classList.remove('specimen-interactive-active');
 
                     if (worldKey === 'aurora') {
-                        const btn = document.getElementById('aurora-interaction-trigger');
-                        if (btn) {
-                            const lbl = btn.querySelector('.btn-label');
-                            const arr = btn.querySelector('.interaction-arrow');
-                            if (lbl) lbl.textContent = 'Explore Clinical Focus Areas';
-                            if (arr) arr.classList.remove('rotate-180');
-                        }
-                    } else if (worldKey === 'aarav') {
-                        const btn = document.getElementById('aarav-interaction-trigger');
-                        if (btn) {
-                            const lbl = btn.querySelector('.btn-label');
-                            const arr = btn.querySelector('.interaction-arrow');
-                            if (lbl) lbl.textContent = 'EXPLORE ARCHITECTURAL STUDIES';
-                            if (arr) arr.classList.remove('rotate-180');
-                        }
-                        const figLbl = document.getElementById('aarav-fig-label');
-                        if (figLbl) figLbl.textContent = '[STUDY 01 // VOLUMETRIC MASSING]';
+                        const feedback = document.getElementById('aurora-demo-feedback');
+                        if (feedback) feedback.classList.add('hidden');
                     } else if (worldKey === 'spice') {
-                        const btn = document.getElementById('spice-interaction-trigger');
-                        if (btn) {
-                            const lbl = btn.querySelector('.btn-label');
-                            const arr = btn.querySelector('.interaction-arrow');
-                            if (lbl) lbl.textContent = 'Explore Tasting Sequences';
-                            if (arr) arr.classList.remove('rotate-180');
-                        }
+                        const feedback = document.getElementById('spice-demo-feedback');
+                        if (feedback) feedback.classList.add('hidden');
                     }
                 }
 
@@ -1838,276 +1940,250 @@ function renderModernExperience(currentPath) {
                 if (mobileTabs.aarav) addListener(mobileTabs.aarav, 'click', () => switchWorld('aarav'));
                 if (mobileTabs.spice) addListener(mobileTabs.spice, 'click', () => switchWorld('spice'));
 
-                // 2. Specimen Native Interaction Triggers
-                // Aurora Trigger
-                const auroraBtn = document.getElementById('aurora-interaction-trigger');
-                if (auroraBtn) {
-                    addListener(auroraBtn, 'click', () => {
-                        const auroraWorld = worlds.aurora;
-                        if (!auroraWorld) return;
-                        const isActive = auroraWorld.classList.toggle('specimen-interactive-active');
-                        const lbl = auroraBtn.querySelector('.btn-label');
-                        const arr = auroraBtn.querySelector('.interaction-arrow');
-                        if (lbl) lbl.textContent = isActive ? 'Restore Protocols' : 'Explore Clinical Protocols';
-                        if (arr) arr.classList.toggle('rotate-180', isActive);
-                    });
-                }
+                // 2. Aurora Clinic Interactive Handlers
+                // 2A. Care Content Accordion
+                const auroraAccordionButtons = document.querySelectorAll('.aurora-accordion-btn');
+                auroraAccordionButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        const item = btn.closest('.aurora-accordion-item');
+                        if (!item) return;
+                        const content = item.querySelector('.aurora-accordion-content');
+                        const isExpanded = btn.getAttribute('aria-expanded') === 'true';
 
-                // Aarav Trigger
-                const aaravBtn = document.getElementById('aarav-interaction-trigger');
-                if (aaravBtn) {
-                    addListener(aaravBtn, 'click', () => {
-                        const aaravWorld = worlds.aarav;
-                        if (!aaravWorld) return;
-                        const isActive = aaravWorld.classList.toggle('specimen-interactive-active');
-                        const lbl = aaravBtn.querySelector('.btn-label');
-                        const arr = aaravBtn.querySelector('.interaction-arrow');
-                        if (lbl) lbl.textContent = isActive ? 'COLLAPSE STUDIES' : 'EXPLORE ARCHITECTURAL STUDIES';
-                        if (arr) arr.classList.toggle('rotate-180', isActive);
-                        const figLbl = document.getElementById('aarav-fig-label');
-                        if (figLbl) figLbl.textContent = isActive ? '[STUDY 01 // EXPANDED]' : '[STUDY 01 // VOLUMETRIC MASSING]';
-                    });
-                }
-
-                // Spice Trigger
-                const spiceBtn = document.getElementById('spice-interaction-trigger');
-                if (spiceBtn) {
-                    addListener(spiceBtn, 'click', () => {
-                        const spiceWorld = worlds.spice;
-                        if (!spiceWorld) return;
-                        const isActive = spiceWorld.classList.toggle('specimen-interactive-active');
-                        const lbl = spiceBtn.querySelector('.btn-label');
-                        const arr = spiceBtn.querySelector('.interaction-arrow');
-                        if (lbl) lbl.textContent = isActive ? 'Collapse Sequences' : 'Explore Tasting Sequences';
-                        if (arr) arr.classList.toggle('rotate-180', isActive);
-                    });
-                }
-
-                
-                // 2B. Aurora Approach Selector Wiring
-                const auroraTabs = {
-                    harmonization: document.getElementById('aurora-tab-harmonization'),
-                    restoration: document.getElementById('aurora-tab-restoration'),
-                    preservation: document.getElementById('aurora-tab-preservation')
-                };
-                const auroraStatus = document.getElementById('aurora-approach-status');
-                const auroraGroup = document.getElementById('aurora-svg-group');
-                const auroraNode = document.getElementById('aurora-pulse-node');
-                const auroraFocusDetail = document.getElementById('aurora-focus-detail');
-
-                function setAuroraApproach(approachKey) {
-                    Object.keys(auroraTabs).forEach(k => {
-                        const tab = auroraTabs[k];
-                        if (tab) tab.classList.toggle('active', k === approachKey);
-                    });
-                    const statusMap = {
-                        harmonization: '[FOCUS 01 // FACIAL ARCHITECTURE & SYMMETRY]',
-                        restoration: '[FOCUS 02 // DERMAL HEALTH & BARRIER RENEWAL]',
-                        preservation: '[FOCUS 03 // PREVENTATIVE SKIN MAINTENANCE]'
-                    };
-                    if (auroraStatus) {
-                        auroraStatus.textContent = statusMap[approachKey] || ('[ACTIVE: ' + approachKey.toUpperCase() + ']');
-                    }
-                    if (auroraFocusDetail) {
-                        const detailData = {
-                            harmonization: {
-                                title: 'CLINICAL EVALUATION: FACIAL ARCHITECTURE & SYMMETRY',
-                                time: 'IN-PERSON PHYSICIAN ASSESSMENT',
-                                desc: 'Our physician evaluates anatomical landmarks, soft-tissue volume distribution, and natural expression dynamics. Treatment pathways prioritize balance over augmentation to preserve individual character.',
-                                points: ['· Multi-Angle Anatomical Review', '· Structural Volume Assessment', '· Conservative Treatment Planning']
-                            },
-                            restoration: {
-                                title: 'CLINICAL EVALUATION: DERMAL HEALTH & BARRIER RENEWAL',
-                                time: 'DIAGNOSTIC PROTOCOL',
-                                desc: 'Assessment of skin barrier integrity, vascular reactivity, and tissue resilience. Targeted clinical formulations and micro-treatments formulated to restore lipid envelope stability.',
-                                points: ['· Epidermal Moisture Analysis', '· Targeted Collagen Support Pathways', '· Low-Inflammation Formulations']
-                            },
-                            preservation: {
-                                title: 'CLINICAL EVALUATION: PREVENTATIVE SKIN MAINTENANCE',
-                                time: 'LONGITUDINAL REVIEW',
-                                desc: 'Longitudinal skin preservation designed around environmental defense and cellular turnover cadence. Proactive regimens maintain vitality without disruptive downtime.',
-                                points: ['· Seasonal Regimen Adjustments', '· Photoprotective Defense Protocols', '· Unhurried Longitudinal Care']
+                        document.querySelectorAll('.aurora-accordion-item').forEach(other => {
+                            if (other !== item) {
+                                other.classList.remove('active');
+                                const otherBtn = other.querySelector('.aurora-accordion-btn');
+                                const otherContent = other.querySelector('.aurora-accordion-content');
+                                if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+                                if (otherContent) otherContent.classList.add('hidden');
                             }
-                        };
-                        const d = detailData[approachKey];
-                        if (d) {
-                            auroraFocusDetail.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#E3D9CE]">' +
-                                '<span class="text-[11px] font-bold text-[#2D5A46] tracking-wide font-mono">' + d.title + '</span>' +
-                                '<span class="text-[10px] font-mono text-[#7D7571]">' + d.time + '</span>' +
-                                '</div>' +
-                                '<p class="text-xs text-[#524B48] leading-relaxed mb-3">' + d.desc + '</p>' +
-                                '<div class="flex flex-wrap items-center gap-4 text-[10px] font-mono text-[#7D7571]">' +
-                                d.points.map(function(p) { return '<span>' + p + '</span>'; }).join('') +
-                                '</div>';
-                        }
-                    }
-                    if (auroraGroup) {
-                        if (approachKey === 'harmonization') {
-                            auroraGroup.style.transform = 'scale(1) rotate(0deg)';
-                            if (auroraNode) auroraNode.setAttribute('fill', '#C88A75');
-                        } else if (approachKey === 'restoration') {
-                            auroraGroup.style.transform = 'scale(1.08) rotate(12deg)';
-                            if (auroraNode) auroraNode.setAttribute('fill', '#2D5A46');
-                        } else if (approachKey === 'preservation') {
-                            auroraGroup.style.transform = 'scale(0.95) rotate(-8deg)';
-                            if (auroraNode) auroraNode.setAttribute('fill', '#D4AF37');
-                        }
-                    }
-                }
-                if (auroraTabs.harmonization) addListener(auroraTabs.harmonization, 'click', () => setAuroraApproach('harmonization'));
-                if (auroraTabs.restoration) addListener(auroraTabs.restoration, 'click', () => setAuroraApproach('restoration'));
-                if (auroraTabs.preservation) addListener(auroraTabs.preservation, 'click', () => setAuroraApproach('preservation'));
+                        });
 
-                // 2C. Aarav Property Explorer Wiring
-                const aaravTabs = {
-                    elevation: document.getElementById('aarav-tab-elevation'),
-                    plan: document.getElementById('aarav-tab-plan'),
-                    materials: document.getElementById('aarav-tab-materials'),
-                    connectivity: document.getElementById('aarav-tab-connectivity')
-                };
-                const aaravStatus = document.getElementById('aarav-mode-status');
-                const aaravPoly = document.getElementById('aarav-elevation-poly');
+                        item.classList.toggle('active', !isExpanded);
+                        btn.setAttribute('aria-expanded', String(!isExpanded));
+                        if (content) {
+                            content.classList.toggle('hidden', isExpanded);
+                        }
+                    });
+                });
+
+                // 2B. Consultation Intake UX Demo
+                let auroraConcern = 'Facial Care';
+                let auroraWindow = 'Morning';
+                const auroraConcernButtons = document.querySelectorAll('.aurora-concern-btn');
+                const auroraWindowButtons = document.querySelectorAll('.aurora-window-btn');
+                const auroraDemoStatus = document.getElementById('aurora-demo-status');
+                const auroraTestIntakeBtn = document.getElementById('aurora-test-intake-btn');
+                const auroraDemoFeedback = document.getElementById('aurora-demo-feedback');
+
+                auroraConcernButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        auroraConcernButtons.forEach(b => {
+                            b.classList.remove('active', 'bg-[#2D5A46]', 'text-white');
+                            b.classList.add('bg-[#F8F5EE]', 'text-[#1A2E23]');
+                        });
+                        btn.classList.add('active', 'bg-[#2D5A46]', 'text-white');
+                        btn.classList.remove('bg-[#F8F5EE]', 'text-[#1A2E23]');
+                        auroraConcern = btn.getAttribute('data-value') || btn.textContent.trim();
+                        if (auroraDemoStatus) auroraDemoStatus.textContent = '[SAMPLE SELECTION: ' + auroraConcern + ' · ' + auroraWindow + ']';
+                    });
+                });
+
+                auroraWindowButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        auroraWindowButtons.forEach(b => {
+                            b.classList.remove('active', 'bg-[#2D5A46]', 'text-white');
+                            b.classList.add('bg-[#F8F5EE]', 'text-[#1A2E23]');
+                        });
+                        btn.classList.add('active', 'bg-[#2D5A46]', 'text-white');
+                        btn.classList.remove('bg-[#F8F5EE]', 'text-[#1A2E23]');
+                        auroraWindow = btn.getAttribute('data-value') || btn.textContent.trim();
+                        if (auroraDemoStatus) auroraDemoStatus.textContent = '[SAMPLE SELECTION: ' + auroraConcern + ' · ' + auroraWindow + ']';
+                    });
+                });
+
+                if (auroraTestIntakeBtn && auroraDemoFeedback) {
+                    addListener(auroraTestIntakeBtn, 'click', () => {
+                        auroraDemoFeedback.classList.remove('hidden');
+                    });
+                }
+
+                // 3. Aarav Properties Interactive Handlers
+                // 3A. Typology Master-Detail Switcher
+                const aaravTypologyTabs = document.querySelectorAll('.aarav-typology-tab');
                 const aaravFigLabel = document.getElementById('aarav-fig-label');
-                const aaravStudyDetail = document.getElementById('aarav-study-detail');
+                const aaravPoly = document.getElementById('aarav-elevation-poly');
+                const aaravTypologySpec = document.getElementById('aarav-typology-spec');
 
-                function setAaravMode(modeKey) {
-                    Object.keys(aaravTabs).forEach(k => {
-                        const tab = aaravTabs[k];
-                        if (tab) tab.classList.toggle('active', k === modeKey);
-                    });
-                    const labels = {
-                        elevation: '[STUDY 01 // VOLUMETRIC MASSING]',
-                        plan: '[STUDY 02 // STRUCTURAL ELEVATION]',
-                        materials: '[STUDY 03 // SOLAR & ORIENTATION]',
-                        connectivity: '[STUDY 04 // PERIMETER GROUNDS]'
-                    };
-                    if (aaravStatus) {
-                        aaravStatus.textContent = labels[modeKey] || modeKey;
+                const aaravTypologyData = {
+                    monolith: {
+                        label: '[TYPOLOGY 01 // THE MONOLITH ENCLAVES]',
+                        transform: 'translateY(0) scale(1)',
+                        title: 'ARCHITECTURAL RATIONALE: ENVELOPE DENSITY',
+                        study: 'TYPOLOGY 01 // ENVELOPE DENSITY',
+                        desc: 'Illustrating spatial planning for masonry massing and central light courtyards. Triple-height internal light cores draw ambient illumination into living quarters while mitigating solar gain.',
+                        points: ['· Triple-glazing thermal envelope', '· Structural vertical clear spans', '· High-efficiency facade shading fins']
+                    },
+                    terraces: {
+                        label: '[TYPOLOGY 02 // THE ELEVATED TERRACES]',
+                        transform: 'translateY(-12px) scale(1.05)',
+                        title: 'ARCHITECTURAL RATIONALE: VERTICAL CLEARANCES',
+                        study: 'TYPOLOGY 02 // VERTICAL CLEARANCES',
+                        desc: 'Illustrating spatial planning for sheltered loggias, dual-aspect thermal glazing, and panoramic sightlines. Structural clear spans eliminate internal column interruptions.',
+                        points: ['· Dual-aspect thermal loggias', '· Column-free living expanses', '· Integrated service conduits']
+                    },
+                    perimeter: {
+                        label: '[TYPOLOGY 03 // THE PERIMETER GROUNDS]',
+                        transform: 'translateX(-8px) scale(0.96)',
+                        title: 'ARCHITECTURAL RATIONALE: ACOUSTIC BUFFERS',
+                        study: 'TYPOLOGY 03 // ACOUSTIC BUFFERS',
+                        desc: 'Illustrating spatial planning for privacy buffers and dedicated resident access. Subterranean ramps decouple residential circulation from access roads for acoustic tranquility.',
+                        points: ['· Acoustic landscape berms', '· Subterranean private ingress', '· Discrete delivery routing']
                     }
-                    if (aaravFigLabel) {
-                        aaravFigLabel.textContent = labels[modeKey] || modeKey;
-                    }
-                    if (aaravStudyDetail) {
-                        const studyData = {
-                            elevation: {
-                                title: 'ARCHITECTURAL RATIONALE: VOLUMETRIC MASSING',
-                                ratio: 'STUDY: ENVELOPE DENSITY',
-                                desc: 'The massing composition balances substantial volumetric density with open horizontal air pathways. Triple-height internal light cores draw ambient morning illumination into primary living quarters while mitigating solar thermal gain.',
-                                points: ['· Verified RERA Title Verification', '· Engineered Acoustic Attenuation', '· Private Parking Footprint']
-                            },
-                            plan: {
-                                title: 'ARCHITECTURAL RATIONALE: STRUCTURAL ELEVATION',
-                                ratio: 'STUDY: VERTICAL CLEARANCES',
-                                desc: 'Structural floor-to-ceiling heights engineered for superior thermal buoyancy and sightline breadth. Reinforced structural spans eliminate internal column interruptions across primary entertainment salons.',
-                                points: ['· Uninterrupted Spatial Spans', '· Dual-Aspect Balcony Slabs', '· Integrated Service Shafts']
-                            },
-                            materials: {
-                                title: 'ARCHITECTURAL RATIONALE: SOLAR & SITE ORIENTATION',
-                                ratio: 'STUDY: DIURNAL SHADING',
-                                desc: 'Carefully engineered deep window reveals and architectural overhangs shade glass expanses during peak summer sun angles while capturing lower winter rays for natural passive warmth.',
-                                points: ['· Low-E Insulated Glazing', '· Micro-Climate Air Cavities', '· Ambient Shading Fins']
-                            },
-                            connectivity: {
-                                title: 'ARCHITECTURAL RATIONALE: PERIMETER & ACCESS GROUNDS',
-                                ratio: 'STUDY: ACOUSTIC BUFFERS',
-                                desc: 'Private resident security gatehouses and dedicated private subterranean ramps decouple residential circulation from perimeter roads, ensuring complete acoustic and visual privacy.',
-                                points: ['· Dedicated Private Gatehouse', '· Landscaped Acoustic Berms', '· Secure Private Deliveries']
-                            }
-                        };
-                        const s = studyData[modeKey];
-                        if (s) {
-                            aaravStudyDetail.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">' +
-                                '<span class="text-[11px] text-[#D4A853] font-bold">' + s.title + '</span>' +
-                                '<span class="text-[10px] text-[#8EADC4]">' + s.ratio + '</span>' +
-                                '</div>' +
-                                '<p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">' + s.desc + '</p>' +
-                                '<div class="flex flex-wrap items-center gap-4 text-[10px] text-[#8EADC4]">' +
-                                s.points.map(function(p) { return '<span>' + p + '</span>'; }).join('') +
-                                '</div>';
-                        }
-                    }
-                    if (aaravPoly) {
-                        if (modeKey === 'elevation') aaravPoly.style.transform = 'translateY(0) scale(1)';
-                        else if (modeKey === 'plan') aaravPoly.style.transform = 'translateY(-14px) scale(1.06)';
-                        else if (modeKey === 'materials') aaravPoly.style.transform = 'translateY(8px) scale(0.96)';
-                        else if (modeKey === 'connectivity') aaravPoly.style.transform = 'translateX(-12px) scale(1.02)';
-                    }
-                }
-                if (aaravTabs.elevation) addListener(aaravTabs.elevation, 'click', () => setAaravMode('elevation'));
-                if (aaravTabs.plan) addListener(aaravTabs.plan, 'click', () => setAaravMode('plan'));
-                if (aaravTabs.materials) addListener(aaravTabs.materials, 'click', () => setAaravMode('materials'));
-                if (aaravTabs.connectivity) addListener(aaravTabs.connectivity, 'click', () => setAaravMode('connectivity'));
-
-                // 2D. Spice Tasting Sequence Wiring
-                const spiceTabs = {
-                    seq1: document.getElementById('spice-tab-seq1'),
-                    seq2: document.getElementById('spice-tab-seq2'),
-                    seq3: document.getElementById('spice-tab-seq3')
                 };
-                const spiceCourseStatus = document.getElementById('spice-course-status');
-                const spiceRotatingEmber = document.getElementById('spice-rotating-ember');
-                const spiceFigLabel = document.getElementById('spice-fig-label');
-                const spiceTastingDetail = document.getElementById('spice-tasting-detail');
 
-                function setSpiceSequence(seqKey) {
-                    Object.keys(spiceTabs).forEach(k => {
-                        const tab = spiceTabs[k];
-                        if (tab) tab.classList.toggle('active', k === seqKey);
-                    });
-                    const descriptions = {
-                        seq1: '[ACT I // THE HEARTH & EMBERS]',
-                        seq2: '[ACT II // SLOW-BRAISED HERITAGE]',
-                        seq3: '[ACT III // BOTANICAL CONFECTIONS]'
-                    };
-                    const figLabels = {
-                        seq1: '[ACT I // THE HEARTH]',
-                        seq2: '[ACT II // SLOW BRAISE]',
-                        seq3: '[ACT III // BOTANICALS]'
-                    };
-                    if (spiceCourseStatus) spiceCourseStatus.textContent = descriptions[seqKey] || seqKey;
-                    if (spiceFigLabel) spiceFigLabel.textContent = figLabels[seqKey] || seqKey;
-                    if (spiceTastingDetail) {
-                        const tastingData = {
-                            seq1: {
-                                focus: 'CULINARY FOCUS: DIRECT CHARCOAL EMBERS',
-                                temper: 'TEMPERING: WHOLE CUMIN & ROCK SALT',
-                                desc: 'Ingredients touch seasoned iron platters over slow embers. Smoky sweetness from caramelizing grains is balanced with crushed black mustard seed, hand-picked curry leaves, and a cool tamarind reduction.',
-                                points: ['· Pairing: Smoked Saffron Infusion', '· Seasoning: Stone-Pounded Dry Spices', '· Service: Immediate Fireside Plating']
-                            },
-                            seq2: {
-                                focus: 'CULINARY FOCUS: SLOW COPPER VESSEL BRAISE',
-                                temper: 'TEMPERING: CRACKED PEPPERCORN & STAR ANISE',
-                                desc: 'Rich, layered curry bases simmered for hours over low embers in heavy copper vessels. Stone-ground aromatic pastes release essential spice oils that penetrate tender proteins and root vegetables.',
-                                points: ['· Pairing: Spiced Berry Cordial', '· Bread: Clay-Tandoor Crisp Roti', '· Service: Tableside Pot Pouring']
-                            },
-                            seq3: {
-                                focus: 'CULINARY FOCUS: HAND-CHURNED ICE WELL',
-                                temper: 'TEMPERING: GREEN CARDAMOM VEIL',
-                                desc: 'Chilled cream infused with freshly crushed cardamom pods and wild wildflower honey. Lightly toasted pistachios and edible gold leaf create an elegant, cooling conclusion to fire and spice.',
-                                points: ['· Pairing: Kashmiri Kahwa Tea', '· Sweetness: Raw Unrefined Jaggery', '· Service: Chilled Stone Chalice']
-                            }
-                        };
-                        const t = tastingData[seqKey];
-                        if (t) {
-                            spiceTastingDetail.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#521624]">' +
-                                '<span class="text-xs font-serif italic text-[#E59124]">' + t.focus + '</span>' +
-                                '<span class="text-[10px] font-mono text-[#DFBEB4]">' + t.temper + '</span>' +
+                aaravTypologyTabs.forEach(tab => {
+                    addListener(tab, 'click', () => {
+                        const typeKey = tab.getAttribute('data-typology') || 'monolith';
+                        aaravTypologyTabs.forEach(t => {
+                            t.classList.remove('active', 'border-2', 'border-[#D4A853]');
+                            t.classList.add('border', 'border-[#223854]', 'bg-[#142236]/70');
+                        });
+                        tab.classList.add('active', 'border-2', 'border-[#D4A853]');
+                        tab.classList.remove('border-[#223854]', 'bg-[#142236]/70');
+
+                        const data = aaravTypologyData[typeKey] || aaravTypologyData.monolith;
+                        if (aaravFigLabel) aaravFigLabel.textContent = data.label;
+                        if (aaravPoly) aaravPoly.style.transform = data.transform;
+                        if (aaravTypologySpec) {
+                            aaravTypologySpec.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">' +
+                                '<span class="text-xs text-[#D4A853] font-bold">' + data.title + '</span>' +
+                                '<span class="text-[10px] text-[#8EADC4]">' + data.study + '</span>' +
                                 '</div>' +
-                                '<p class="text-xs text-[#FAF2EA] leading-relaxed mb-3">' + t.desc + '</p>' +
-                                '<div class="flex flex-wrap items-center gap-4 text-[10px] text-[#DFBEB4]">' +
-                                t.points.map(function(p) { return '<span>' + p + '</span>'; }).join('') +
+                                '<p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">' + data.desc + '</p>' +
+                                '<div class="flex flex-wrap items-center gap-4 text-[10px] text-[#8EADC4]">' +
+                                data.points.map(function(p) { return '<span>' + p + '</span>'; }).join('') +
                                 '</div>';
                         }
+                    });
+                });
+
+                // 3B. Spatial Dossier Inspector
+                const aaravDossierTabs = document.querySelectorAll('.aarav-dossier-tab');
+                const aaravDossierContent = document.getElementById('aarav-dossier-content');
+
+                const aaravDossierData = {
+                    envelope: {
+                        title: 'ARCHITECTURAL RATIONALE: ENVELOPE DENSITY',
+                        sheet: 'SHEET 01 // VOLUMETRIC ANALYSIS',
+                        desc: 'Illustrating how high-value development platforms present architectural massing ratios and thermal insulation strategies. Clear diagrams convey volumetric balance and natural air convection without complex engineering jargon.',
+                        points: ['· Triple-glazing thermal envelope', '· Structural vertical clear spans', '· High-efficiency facade shading fins']
+                    },
+                    solar: {
+                        title: 'ARCHITECTURAL RATIONALE: DIURNAL SHADING',
+                        sheet: 'SHEET 02 // SOLAR ORIENTATION',
+                        desc: 'Carefully calculated deep window reveals and architectural overhangs shade glass expanses during peak summer sun angles while capturing lower winter rays for natural passive warmth.',
+                        points: ['· Low-E insulated glazing', '· Micro-climate air cavities', '· Ambient shading fins']
+                    },
+                    acoustic: {
+                        title: 'ARCHITECTURAL RATIONALE: ACOUSTIC ATTENUATION',
+                        sheet: 'SHEET 03 // ACOUSTIC BUFFERS',
+                        desc: 'Private resident security gatehouses and dedicated private subterranean ramps decouple residential circulation from perimeter roads, ensuring complete acoustic and visual privacy.',
+                        points: ['· Dedicated private gatehouse', '· Landscaped acoustic berms', '· Secure private deliveries']
                     }
-                    if (spiceRotatingEmber) {
-                        if (seqKey === 'seq1') spiceRotatingEmber.style.filter = 'brightness(1)';
-                        else if (seqKey === 'seq2') spiceRotatingEmber.style.filter = 'brightness(1.35) contrast(1.2)';
-                        else if (seqKey === 'seq3') spiceRotatingEmber.style.filter = 'brightness(0.9) hue-rotate(-20deg)';
-                    }
+                };
+
+                aaravDossierTabs.forEach(tab => {
+                    addListener(tab, 'click', () => {
+                        const sheetKey = tab.getAttribute('data-sheet') || 'envelope';
+                        aaravDossierTabs.forEach(t => {
+                            t.classList.remove('active', 'border-2', 'border-[#D4A853]');
+                            t.classList.add('border', 'border-[#223854]', 'bg-[#142236]/70');
+                        });
+                        tab.classList.add('active', 'border-2', 'border-[#D4A853]');
+                        tab.classList.remove('border-[#223854]', 'bg-[#142236]/70');
+
+                        const sheet = aaravDossierData[sheetKey] || aaravDossierData.envelope;
+                        if (aaravDossierContent) {
+                            aaravDossierContent.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-[#223854]">' +
+                                '<span class="text-xs text-[#D4A853] font-bold">' + sheet.title + '</span>' +
+                                '<span class="text-[10px] text-[#8EADC4]">' + sheet.sheet + '</span>' +
+                                '</div>' +
+                                '<p class="text-xs text-[#ECE7DF] leading-relaxed font-sans mb-3">' + sheet.desc + '</p>' +
+                                '<div class="flex flex-wrap items-center gap-4 text-[10px] text-[#8EADC4]">' +
+                                sheet.points.map(function(p) { return '<span>' + p + '</span>'; }).join('') +
+                                '</div>';
+                        }
+                    });
+                });
+
+                // 4. The Spice Room Interactive Handlers
+                // 4A. Menu Course Filter
+                const spiceFilterButtons = document.querySelectorAll('.spice-menu-filter-btn');
+                const spiceMenuItems = document.querySelectorAll('.spice-menu-item');
+
+                spiceFilterButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        const filter = btn.getAttribute('data-filter') || 'all';
+                        spiceFilterButtons.forEach(b => {
+                            b.classList.remove('active', 'bg-[#C24628]', 'text-[#FAF2EA]', 'border-[#C24628]');
+                            b.classList.add('bg-[#260810]', 'text-[#DFBEB4]', 'border-[#521624]');
+                        });
+                        btn.classList.add('active', 'bg-[#C24628]', 'text-[#FAF2EA]', 'border-[#C24628]');
+                        btn.classList.remove('bg-[#260810]', 'text-[#DFBEB4]', 'border-[#521624]');
+
+                        spiceMenuItems.forEach(item => {
+                            const course = item.getAttribute('data-course');
+                            if (filter === 'all' || course === filter) {
+                                item.classList.remove('hidden-filter');
+                            } else {
+                                item.classList.add('hidden-filter');
+                            }
+                        });
+                    });
+                });
+
+                // 4B. Sample Reservation UX Demo
+                let spiceParty = '2 Guests';
+                let spiceSlot = 'Early Seating';
+                const spicePartyButtons = document.querySelectorAll('.spice-party-btn');
+                const spiceSlotButtons = document.querySelectorAll('.spice-slot-btn');
+                const spiceDemoStatus = document.getElementById('spice-demo-status');
+                const spiceTestBookingBtn = document.getElementById('spice-test-booking-btn');
+                const spiceDemoFeedback = document.getElementById('spice-demo-feedback');
+
+                spicePartyButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        spicePartyButtons.forEach(b => {
+                            b.classList.remove('active', 'bg-[#C24628]', 'text-white');
+                            b.classList.add('bg-[#1C060C]', 'text-[#DFBEB4]');
+                        });
+                        btn.classList.add('active', 'bg-[#C24628]', 'text-white');
+                        btn.classList.remove('bg-[#1C060C]', 'text-[#DFBEB4]');
+                        spiceParty = btn.getAttribute('data-value') || btn.textContent.trim();
+                        if (spiceDemoStatus) spiceDemoStatus.textContent = '[SAMPLE SELECTION: ' + spiceParty + ' · ' + spiceSlot + ']';
+                    });
+                });
+
+                spiceSlotButtons.forEach(btn => {
+                    addListener(btn, 'click', () => {
+                        spiceSlotButtons.forEach(b => {
+                            b.classList.remove('active', 'bg-[#C24628]', 'text-white');
+                            b.classList.add('bg-[#1C060C]', 'text-[#DFBEB4]');
+                        });
+                        btn.classList.add('active', 'bg-[#C24628]', 'text-white');
+                        btn.classList.remove('bg-[#1C060C]', 'text-[#DFBEB4]');
+                        spiceSlot = btn.getAttribute('data-value') || btn.textContent.trim();
+                        if (spiceDemoStatus) spiceDemoStatus.textContent = '[SAMPLE SELECTION: ' + spiceParty + ' · ' + spiceSlot + ']';
+                    });
+                });
+
+                if (spiceTestBookingBtn && spiceDemoFeedback) {
+                    addListener(spiceTestBookingBtn, 'click', () => {
+                        spiceDemoFeedback.classList.remove('hidden');
+                    });
                 }
-                if (spiceTabs.seq1) addListener(spiceTabs.seq1, 'click', () => setSpiceSequence('seq1'));
-                if (spiceTabs.seq2) addListener(spiceTabs.seq2, 'click', () => setSpiceSequence('seq2'));
-                if (spiceTabs.seq3) addListener(spiceTabs.seq3, 'click', () => setSpiceSequence('seq3'));
 
 // 3. Curatorial Design Lens Toggle
                 const lensBtn = document.getElementById('design-lens-toggle');
