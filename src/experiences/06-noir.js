@@ -874,7 +874,7 @@ function renderNoirExperience(currentPath = "/") {
                         <h3 class="noir-display text-xl text-[#F5F5F7]">Real Estate Advisory</h3>
                         <p class="text-xs font-serif italic text-[#C8B28E]">"The architecture must be understood before the inquiry."</p>
                         <p class="text-xs text-[#8E8E98] font-sans leading-relaxed">
-                            Floor plan catalogs, RERA compliance display, and direct WhatsApp routing connect brokers directly with qualified buyers.
+                            Floor plan catalogs, structured property disclosure blocks, and direct WhatsApp routing connect brokers directly with qualified buyers.
                         </p>
                     </div>
                     <div class="pt-4 border-t border-white/[0.06] text-[10px] font-mono text-[#8E8E98] space-y-1">
@@ -1435,7 +1435,9 @@ function renderNoirExperience(currentPath = "/") {
 
         html[data-experience="noir"] {
             --color-bg: #08080A;
+            --color-bg-rgb: 8 8 10;
             --color-surface: #101016;
+            --color-surface-rgb: 16 16 22;
             --color-card: #121218;
             --color-card-hover: #171720;
             --color-border: rgba(255, 255, 255, 0.08);
@@ -1449,6 +1451,7 @@ function renderNoirExperience(currentPath = "/") {
             --color-btn-hover: #E4E4E8;
             --color-nav-glass: rgba(8, 8, 10, 0.95);
             --color-accent: #C8B28E;
+            --color-accent-rgb: 200 178 142;
             --color-accent-light: #DECDB3;
         }
 

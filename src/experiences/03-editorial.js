@@ -756,7 +756,7 @@ function renderEditorialExperience(currentPath = "/") {
                                 <span>WCAG 2.1 AA COMPLIANT</span>
                             </div>
                             <div class="space-y-2">
-                                <span class="text-xs font-mono text-emerald-400 block font-semibold">Dr. Alisha Verma, MD &middot; Chief Dermatologist</span>
+                                <span class="text-xs font-mono text-emerald-400 block font-semibold">Sample Practitioner Profile &middot; Clinical Directory</span>
                                 <div class="text-xs text-[#E7E5E4] font-sans">
                                     Transparent treatment rate schedules, doctor qualification cards, and zero-PDF structured service accordions.
                                 </div>
@@ -797,7 +797,7 @@ function renderEditorialExperience(currentPath = "/") {
                         <div class="editorial-specimen-dark p-6 space-y-4">
                             <div class="flex justify-between items-center text-[10px] font-mono text-[#A1A1AA] border-b border-[#27272A] pb-2">
                                 <span>INVENTORY DOSSIER</span>
-                                <span>RERA COMPLIANCE STRUCTURE</span>
+                                <span>COMPLIANCE DISCLOSURE LAYOUT</span>
                             </div>
                             <div class="space-y-2">
                                 <span class="text-xs font-mono text-amber-400 block font-semibold">Floor Plan Viewer &middot; Golf Course Road Corridors</span>
@@ -1384,7 +1384,7 @@ function renderEditorialExperience(currentPath = "/") {
                                 <input type="text"
                                        id="editorial-form-name"
                                        name="name"
-                                       placeholder="Dr. Verma / Aarav Estates"
+                                       placeholder="Practitioner Name / Business Name"
                                        class="w-full px-4 py-3 text-sm bg-white border border-[#111113]/30 rounded-none focus:outline-none focus:border-[#B91C1C] focus:ring-1 focus:ring-[#B91C1C] font-sans transition-colors">
                             </div>
 
@@ -1717,7 +1717,9 @@ function renderEditorialExperience(currentPath = "/") {
     const styles = `
         html[data-experience="editorial"] {
             --color-bg: #F8F8F6;
+            --color-bg-rgb: 248 248 246;
             --color-surface: #FFFFFF;
+            --color-surface-rgb: 255 255 255;
             --color-card: #EFEFEA;
             --color-card-hover: #E8E8E2;
             --color-border: rgba(18, 18, 20, 0.12);
@@ -1731,6 +1733,7 @@ function renderEditorialExperience(currentPath = "/") {
             --color-btn-hover: #2A2A30;
             --color-nav-glass: rgba(248, 248, 246, 0.95);
             --color-accent: #B91C1C;
+            --color-accent-rgb: 185 28 28;
             --color-accent-light: #EF4444;
         }
 

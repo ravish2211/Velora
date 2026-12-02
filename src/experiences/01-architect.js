@@ -50,7 +50,7 @@ function ArchitectHeader(currentPath) {
                 </div>
             </div>
         </div>
-        <div id="mobile-menu" class="mobile-nav-drawer xl:hidden bg-velora-surface border-b border-velora-border px-4 pt-2 pb-6 space-y-1 shadow-2xl" aria-hidden="true" role="region" aria-label="Mobile Navigation Drawer">
+        <div id="mobile-menu" class="mobile-nav-drawer xl:hidden bg-velora-surface border-b border-velora-border px-4 pt-2 pb-6 space-y-1 shadow-2xl" aria-hidden="true" inert role="region" aria-label="Mobile Navigation Drawer">
             ${mobileNavItem('/services', 'Services')}
             ${mobileNavItem('/industries', 'Industries')}
             ${mobileNavItem('/portfolio', 'Portfolio')}
@@ -186,10 +186,10 @@ function renderArchitectExperience(currentPath = "/") {
 
     const content = `
     <!-- 1. HERO SECTION -->
-    <section id="hero" class="relative pt-24 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+    <section id="hero" class="relative pt-10 pb-20 sm:pt-16 md:pt-36 md:pb-28 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
             <div class="w-full lg:w-[55%] xl:w-[60%]">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-velora-faint border-none text-xs font-semibold uppercase tracking-widest text-velora-accent mb-8 arch-reveal">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-velora-faint border-none text-xs font-semibold uppercase tracking-widest text-velora-accent mb-4 sm:mb-6 md:mb-8 arch-reveal">
                     <span class="w-2 h-2 rounded-full bg-velora-accent animate-pulse"></span>
                     <span>Engineering High-Converting Local Websites</span>
                 </div>

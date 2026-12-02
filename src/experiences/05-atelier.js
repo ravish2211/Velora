@@ -45,12 +45,12 @@ function AtelierHeader(currentPath) {
         </div>
 
         <!-- Main Studio Masthead Body -->
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4">
-            <div class="flex items-center justify-between gap-6">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4">
+            <div class="flex items-center justify-between gap-2 sm:gap-6">
 
                 <!-- Studio Brand Mark -->
                 <a href="/" class="flex items-baseline gap-3 group focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9C4A2F]" aria-label="Velora Digital Atelier Homepage">
-                    <span class="atelier-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1E1B18] group-hover:text-[#9C4A2F] transition-colors">VELORA</span>
+                    <span class="atelier-serif text-2xl sm:text-4xl font-bold tracking-tight text-[#1E1B18] group-hover:text-[#9C4A2F] transition-colors">VELORA</span>
                     <span class="hidden sm:inline-block text-[10px] font-mono uppercase tracking-[0.22em] text-[#7A6F62] border-l border-[#2C2723]/20 pl-3">
                         Atelier &middot; Vol. 05
                     </span>
@@ -68,8 +68,8 @@ function AtelierHeader(currentPath) {
                 </nav>
 
                 <!-- Action Group -->
-                <div class="flex items-center gap-3">
-                    <a href="#atelier-desk" class="atelier-btn-craft inline-flex items-center justify-center px-4 sm:px-5 py-2 min-h-[40px] text-xs font-mono uppercase tracking-[0.16em] font-semibold bg-[#1E1B18] text-[#FBF9F4] hover:bg-[#9C4A2F] transition-colors border border-[#1E1B18] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C4A2F]">
+                <div class="flex items-center gap-1.5 sm:gap-3">
+                    <a href="#atelier-desk" class="atelier-btn-craft inline-flex items-center justify-center text-center px-2.5 sm:px-5 py-2 min-h-[40px] text-[10px] sm:text-xs font-mono uppercase tracking-[0.06em] sm:tracking-[0.16em] font-semibold bg-[#1E1B18] text-[#FBF9F4] hover:bg-[#9C4A2F] transition-colors border border-[#1E1B18] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C4A2F]">
                         <span>Commission Work &rarr;</span>
                     </a>
 
@@ -314,7 +314,7 @@ function renderAtelierExperience(currentPath = "/") {
                     <div class="atelier-paper-sheet relative bg-[#FBF9F4] border border-[#2C2723]/20 p-6 sm:p-8 atelier-shadow space-y-6">
 
                         <!-- Pinned Tape Mark Graphic -->
-                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-28 h-5 bg-[#EFECE4]/90 border-x border-[#2C2723]/20 shadow-xs rotate-[-1deg]" aria-hidden="true"></div>
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-28 h-5 bg-[#EFECE4]/90 border-x border-[#2C2723]/20 shadow-sm rotate-[-1deg]" aria-hidden="true"></div>
 
                         <div class="flex items-center justify-between border-b border-[#2C2723]/15 pb-4">
                             <div>
@@ -585,7 +585,7 @@ function renderAtelierExperience(currentPath = "/") {
                         id="folder-tab-0"
                         aria-selected="true"
                         aria-controls="folder-panel-0"
-                        class="atelier-folder-tab is-active px-5 py-2.5 text-xs font-mono uppercase tracking-wider border border-[#2C2723]/25 bg-[#FBF9F4] text-[#1E1B18] font-bold shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C4A2F]">
+                        class="atelier-folder-tab is-active px-5 py-2.5 text-xs font-mono uppercase tracking-wider border border-[#2C2723]/25 bg-[#FBF9F4] text-[#1E1B18] font-bold shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C4A2F]">
                     <span class="text-[#9C4A2F] mr-1.5">01</span> Aurora Clinic &middot; Healthcare
                 </button>
                 <button type="button"
@@ -650,7 +650,7 @@ function renderAtelierExperience(currentPath = "/") {
                             </div>
 
                             <div class="space-y-4">
-                                <div class="text-xs font-mono text-[#D97757] uppercase tracking-wider">Dr. Alisha Verma, MD &middot; Chief Dermatologist</div>
+                                <div class="text-xs font-mono text-[#D97757] uppercase tracking-wider">Sample Practitioner Profile &middot; Clinical Directory</div>
                                 <p class="text-xs font-sans text-[#A89F91] leading-relaxed">
                                     Transparent treatment rate schedules, doctor qualification credentials, and zero-PDF structured service accordions.
                                 </p>
@@ -712,7 +712,7 @@ function renderAtelierExperience(currentPath = "/") {
                         <div class="lg:col-span-5 bg-[#24211E] text-[#F5F2EB] border border-black p-6 sm:p-8 atelier-shadow space-y-6">
                             <div class="flex items-center justify-between border-b border-[#F5F2EB]/15 pb-4">
                                 <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#D97757]">DOSSIER 02 / REAL ESTATE</span>
-                                <span class="text-[10px] font-mono text-[#A89F91]">RERA STRUCTURE</span>
+                                <span class="text-[10px] font-mono text-[#A89F91]">COMPLIANCE DISCLOSURE LAYOUT</span>
                             </div>
 
                             <div class="space-y-4">
@@ -893,7 +893,7 @@ function renderAtelierExperience(currentPath = "/") {
                 <!-- Principle 1: Lean by Design -->
                 <div class="atelier-pinned-note relative bg-[#FBF9F4] text-[#1E1B18] p-8 border border-[#2C2723]/30 shadow-2xl space-y-6 rotate-[-0.75deg] transition-transform duration-300 hover:rotate-0 atelier-reveal">
                     <!-- Taped corner graphic -->
-                    <div class="absolute -top-3 left-6 w-16 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-xs" aria-hidden="true"></div>
+                    <div class="absolute -top-3 left-6 w-16 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-sm" aria-hidden="true"></div>
 
                     <div class="flex items-center justify-between border-b border-[#2C2723]/15 pb-3 pt-2">
                         <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#9C4A2F] font-bold">PRINCIPLE I &middot; ENGINEERING</span>
@@ -917,7 +917,7 @@ function renderAtelierExperience(currentPath = "/") {
                 <!-- Principle 2: Built for Local Conversion -->
                 <div class="atelier-pinned-note relative bg-[#FBF9F4] text-[#1E1B18] p-8 border border-[#2C2723]/30 shadow-2xl space-y-6 rotate-[0.75deg] transition-transform duration-300 hover:rotate-0 atelier-reveal">
                     <!-- Taped corner graphic -->
-                    <div class="absolute -top-3 right-6 w-16 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-xs" aria-hidden="true"></div>
+                    <div class="absolute -top-3 right-6 w-16 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-sm" aria-hidden="true"></div>
 
                     <div class="flex items-center justify-between border-b border-[#2C2723]/15 pb-3 pt-2">
                         <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#9C4A2F] font-bold">PRINCIPLE II &middot; REVENUE</span>
@@ -941,7 +941,7 @@ function renderAtelierExperience(currentPath = "/") {
                 <!-- Principle 3: Complete Asset Ownership -->
                 <div class="atelier-pinned-note relative bg-[#FBF9F4] text-[#1E1B18] p-8 border border-[#2C2723]/30 shadow-2xl space-y-6 rotate-[-0.5deg] transition-transform duration-300 hover:rotate-0 atelier-reveal">
                     <!-- Taped corner graphic -->
-                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-xs" aria-hidden="true"></div>
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#EFECE4]/95 border border-[#2C2723]/20 shadow-sm" aria-hidden="true"></div>
 
                     <div class="flex items-center justify-between border-b border-[#2C2723]/15 pb-3 pt-2">
                         <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#9C4A2F] font-bold">PRINCIPLE III &middot; SOVEREIGNTY</span>
@@ -1372,7 +1372,7 @@ function renderAtelierExperience(currentPath = "/") {
                                     <input type="text"
                                            id="atelier-audit-name"
                                            name="name"
-                                           placeholder="Dr. Verma / Principal"
+                                           placeholder="Practitioner Name / Principal"
                                            class="w-full px-4 py-3 bg-[#EFECE4] border border-[#2C2723]/25 text-xs font-mono text-[#1E1B18] placeholder-[#7A6F62]/60 focus:outline-none focus:border-[#9C4A2F] focus:bg-[#FBF9F4] transition-colors rounded">
                                 </div>
                                 <div>
@@ -1734,7 +1734,9 @@ function renderAtelierExperience(currentPath = "/") {
     const styles = `
         html[data-experience="atelier"] {
             --color-bg: #F5F2EB;
+            --color-bg-rgb: 245 242 235;
             --color-surface: #FBF9F4;
+            --color-surface-rgb: 251 249 244;
             --color-card: #EFECE4;
             --color-card-hover: #E8E4D8;
             --color-border: rgba(44, 39, 35, 0.14);
@@ -1748,6 +1750,7 @@ function renderAtelierExperience(currentPath = "/") {
             --color-btn-hover: #9C4A2F;
             --color-nav-glass: rgba(251, 249, 244, 0.95);
             --color-accent: #9C4A2F;
+            --color-accent-rgb: 156 74 47;
             --color-accent-light: #D97757;
         }
 

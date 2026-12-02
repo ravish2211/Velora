@@ -151,7 +151,7 @@ function Header(currentPath) {
                 </div>
             </div>
         </div>
-        <div id="mobile-menu" class="mobile-nav-drawer xl:hidden bg-velora-surface border-b border-velora-border px-4 pt-2 pb-6 space-y-1 shadow-2xl" aria-hidden="true" role="region" aria-label="Mobile Navigation Drawer">
+        <div id="mobile-menu" class="mobile-nav-drawer xl:hidden bg-velora-surface border-b border-velora-border px-4 pt-2 pb-6 space-y-1 shadow-2xl" aria-hidden="true" inert role="region" aria-label="Mobile Navigation Drawer">
             ${mobileNavItem('/services', 'Services')}
             ${mobileNavItem('/industries', 'Industries')}
             ${mobileNavItem('/portfolio', 'Portfolio')}
@@ -290,7 +290,7 @@ function FloatingContact(currentPath = '') {
     <!-- Mobile Sticky Contact Bar -->
     <div class="fixed bottom-0 left-0 right-0 z-50 sm:hidden bg-velora-surface/95 backdrop-blur-xl border-t border-velora-border pb-safe">
         <div class="flex items-center justify-between px-3 py-2.5 gap-2">
-            <a href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(defaultMsg)}" id="mobile-whatsapp-btn" onclick="if(window.veloraTrack) window.veloraTrack('cta_click', { button: 'mobile-whatsapp-btn', location: ${escapeHTML(JSON.stringify(currentPath))} })" class="flex-1 flex items-center justify-center gap-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 py-3 min-h-[44px] rounded-xl text-xs font-bold uppercase tracking-wider transition-colors active:scale-95">
+            <a href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(defaultMsg)}" id="mobile-whatsapp-btn" onclick="if(window.veloraTrack) window.veloraTrack('cta_click', { button: 'mobile-whatsapp-btn', location: ${escapeHTML(JSON.stringify(currentPath))} })" class="flex-1 flex items-center justify-center gap-2 bg-emerald-500/10 border border-emerald-600/30 py-3 min-h-[44px] rounded-xl text-xs font-bold uppercase tracking-wider transition-colors active:scale-95">
                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.514 0-9.998 4.484-9.998 9.998 0 1.983.58 3.829 1.58 5.385l-1.613 5.888 6.042-1.583c1.492.81 3.208 1.282 5.011 1.282 5.514 0 10.027-4.484 10.027-9.998 0-5.514-4.513-9.998-10.049-9.998zm5.958 14.158c-.247.693-1.229 1.299-1.999 1.464-.528.113-1.218.204-3.535-.758-2.962-1.229-4.869-4.249-5.018-4.448-.148-.198-1.213-1.613-1.213-3.076 0-1.463.766-2.183 1.038-2.48.272-.297.593-.371.791-.371.198 0 .396.002.569.01.183.008.43-.069.673.515.247.585.841 2.052.915 2.201.074.148.124.321.025.519-.099.198-.148.321-.297.495-.148.173-.313.387-.446.52-.148.148-.303.309-.13.606.173.297.771 1.272 1.657 2.062 1.139 1.015 2.1 1.328 2.397 1.476.297.148.47.124.643-.074.173-.198.742-.866.94-1.163.198-.297.396-.247.668-.148.272.099 1.73.816 2.027.965.297.148.495.223.569.346.074.124.074.718-.173 1.411z"/></svg>
                 WhatsApp
             </a>
@@ -310,7 +310,7 @@ function ScrollToTop() {
     return `
     <!-- Scroll To Top Button -->
     <button id="scroll-to-top" 
-        class="fixed bottom-24 right-4 sm:bottom-22 sm:right-6 z-40 p-3 min-w-[44px] min-h-[44px] rounded-full bg-velora-surface/90 hover:bg-velora-surface text-velora-muted hover:text-velora-text border border-velora-border shadow-lg backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-velora-accent flex items-center justify-center cursor-pointer"
+        class="fixed bottom-24 right-4 sm:bottom-24 sm:right-6 z-40 p-3 min-w-[44px] min-h-[44px] rounded-full bg-velora-surface/90 hover:bg-velora-surface text-velora-muted hover:text-velora-text border border-velora-border shadow-lg backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-velora-accent flex items-center justify-center cursor-pointer"
         aria-label="Scroll to top of page"
         title="Scroll to top">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -428,12 +428,9 @@ function BaseLayout(req, meta, contentSlots, scriptContent = '', providedExp = n
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    ${(currentExp === 'classic' || currentExp === 'editorial' || currentExp === 'atelier' || currentExp === 'modern') ? `
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">` : ''}
     <link rel="stylesheet" href="/styles.css">
-    ${currentExp === 'atelier' ? `
-    <script src="/vendor/gsap.min.js" defer></script>
-    <script src="/vendor/ScrollTrigger.min.js" defer></script>
-    <script src="/vendor/lenis.min.js" defer></script>
-    ` : ''}
     <script>
         const paramTheme = new URLSearchParams(window.location.search).get('theme');
         const storedTheme = paramTheme || localStorage.getItem('studio-theme') || 'onyx';
@@ -443,61 +440,114 @@ function BaseLayout(req, meta, contentSlots, scriptContent = '', providedExp = n
         :root {
             /* Theme 1: Onyx / Champagne (Default) */
             --color-bg: #070708;
+            --color-bg-rgb: 7 7 8;
             --color-surface: #0E0E11;
+            --color-surface-rgb: 14 14 17;
             --color-card: #121216;
+            --color-card-rgb: 18 18 22;
             --color-card-hover: #18181d;
             --color-border: rgba(212, 175, 55, 0.12);
+            --color-border-rgb: 212 175 55;
+            --color-border-alpha: 0.12;
             --color-border-strong: rgba(212, 175, 55, 0.25);
+            --color-border-strong-rgb: 212 175 55;
+            --color-border-strong-alpha: 0.25;
             --color-text-main: #f1f5f9;
+            --color-text-main-rgb: 241 245 249;
             --color-text-muted: #94a3b8;
+            --color-text-muted-rgb: 148 163 184;
             --color-faint: rgba(212, 175, 55, 0.04);
             --color-faint-hover: rgba(212, 175, 55, 0.08);
             --color-btn-bg: #D4AF37;
+            --color-btn-bg-rgb: 212 175 55;
             --color-btn-text: #070708;
+            --color-btn-text-rgb: 7 7 8;
             --color-btn-hover: #F3E5AB;
             --color-nav-glass: rgba(7, 7, 8, 0.90);
             --color-accent: #d4af37;
+            --color-accent-rgb: 212 175 55;
             --color-accent-light: #f3e5ab;
+            --color-accent-light-rgb: 243 229 171;
         }
         
         html[data-theme="obsidian"] {
             /* Theme 2: Obsidian / Titanium */
             --color-bg: #050608;
+            --color-bg-rgb: 5 6 8;
             --color-surface: #0D0F14;
+            --color-surface-rgb: 13 15 20;
             --color-card: #13161c;
+            --color-card-rgb: 19 22 28;
             --color-card-hover: #1a1e26;
             --color-border: rgba(226, 232, 240, 0.08);
+            --color-border-rgb: 226 232 240;
+            --color-border-alpha: 0.08;
             --color-border-strong: rgba(226, 232, 240, 0.2);
+            --color-border-strong-rgb: 226 232 240;
+            --color-border-strong-alpha: 0.2;
             --color-text-main: #f8fafc;
+            --color-text-main-rgb: 248 250 252;
             --color-text-muted: #64748b;
+            --color-text-muted-rgb: 100 116 139;
             --color-faint: rgba(226, 232, 240, 0.03);
             --color-faint-hover: rgba(226, 232, 240, 0.07);
             --color-btn-bg: #E2E8F0;
+            --color-btn-bg-rgb: 226 232 240;
             --color-btn-text: #050608;
+            --color-btn-text-rgb: 5 6 8;
             --color-btn-hover: #ffffff;
             --color-nav-glass: rgba(5, 6, 8, 0.90);
             --color-accent: #e2e8f0;
+            --color-accent-rgb: 226 232 240;
             --color-accent-light: #ffffff;
+            --color-accent-light-rgb: 255 255 255;
         }
 
         html[data-theme="midnight"] {
             /* Theme 3: Midnight / Cobalt */
             --color-bg: #030816;
+            --color-bg-rgb: 3 8 22;
             --color-surface: #071022;
+            --color-surface-rgb: 7 16 34;
             --color-card: #0a142b;
+            --color-card-rgb: 10 20 43;
             --color-card-hover: #101d3a;
             --color-border: rgba(56, 189, 248, 0.12);
+            --color-border-rgb: 56 189 248;
+            --color-border-alpha: 0.12;
             --color-border-strong: rgba(56, 189, 248, 0.25);
+            --color-border-strong-rgb: 56 189 248;
+            --color-border-strong-alpha: 0.25;
             --color-text-main: #f0f9ff;
+            --color-text-main-rgb: 240 249 255;
             --color-text-muted: #7dd3fc;
+            --color-text-muted-rgb: 125 211 252;
             --color-faint: rgba(56, 189, 248, 0.04);
             --color-faint-hover: rgba(56, 189, 248, 0.08);
             --color-btn-bg: #0ea5e9;
+            --color-btn-bg-rgb: 14 165 233;
             --color-btn-text: #030816;
+            --color-btn-text-rgb: 3 8 22;
             --color-btn-hover: #38bdf8;
             --color-nav-glass: rgba(3, 8, 22, 0.90);
             --color-accent: #0ea5e9;
+            --color-accent-rgb: 14 165 233;
             --color-accent-light: #38bdf8;
+            --color-accent-light-rgb: 56 189 248;
+        }
+
+        /* Theme-aware WhatsApp Mobile CTA contrast (WCAG AA across dark & light surfaces) */
+        #mobile-whatsapp-btn {
+            color: #34D399;
+            border-color: rgba(52, 211, 153, 0.35);
+        }
+        html[data-experience="classic"] #mobile-whatsapp-btn,
+        html[data-experience="editorial"] #mobile-whatsapp-btn,
+        html[data-experience="modern"] #mobile-whatsapp-btn,
+        html[data-experience="atelier"] #mobile-whatsapp-btn {
+            color: #065F46;
+            background-color: rgba(16, 185, 129, 0.12);
+            border-color: rgba(4, 120, 87, 0.35);
         }
 
 
@@ -620,11 +670,18 @@ function BaseLayout(req, meta, contentSlots, scriptContent = '', providedExp = n
 
         /* Mobile Navigation Drawer Transition */
         .mobile-nav-drawer {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
             opacity: 0;
             transform: translateY(-8px);
             visibility: hidden;
             pointer-events: none;
-            transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1), transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+            transition:
+                opacity 220ms cubic-bezier(0.16, 1, 0.3, 1),
+                transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+                visibility 0s linear 220ms;
             transform-origin: top center;
         }
         .mobile-nav-drawer.is-open {
@@ -632,10 +689,16 @@ function BaseLayout(req, meta, contentSlots, scriptContent = '', providedExp = n
             transform: translateY(0);
             visibility: visible;
             pointer-events: auto;
+            transition:
+                opacity 220ms cubic-bezier(0.16, 1, 0.3, 1),
+                transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+                visibility 0s linear 0s;
         }
         @media (prefers-reduced-motion: reduce) {
-            .mobile-nav-drawer {
+            .mobile-nav-drawer,
+            .mobile-nav-drawer.is-open {
                 transition: none !important;
+                transition-delay: 0s !important;
             }
         }
         
@@ -748,8 +811,9 @@ ${styleContent}
         const menu = document.getElementById('mobile-menu');
         if (menuBtn && menu) {
             function openMenu() {
-                menu.classList.add('is-open');
+                menu.removeAttribute('inert');
                 menu.removeAttribute('aria-hidden');
+                menu.classList.add('is-open');
                 menuBtn.setAttribute('aria-expanded', 'true');
                 document.body.style.overflow = 'hidden';
             }
@@ -758,6 +822,7 @@ ${styleContent}
                 if (!menu.classList.contains('is-open')) return;
                 menu.classList.remove('is-open');
                 menu.setAttribute('aria-hidden', 'true');
+                menu.setAttribute('inert', '');
                 menuBtn.setAttribute('aria-expanded', 'false');
                 document.body.style.overflow = '';
                 if (restoreFocus) {

@@ -3,7 +3,7 @@
 // ============================================================================ //
 
 const CONFIG = {
-    baseUrl: process.env.BASE_URL || 'https://veloradigital.co.in',
+    baseUrl: process.env.BASE_URL || 'https://velora-ds6e.onrender.com',
     gaMeasurementId: (process.env.GA_MEASUREMENT_ID || '').trim(),
     phone: process.env.CONTACT_PHONE || '+91 73037 33735',
     whatsapp: process.env.CONTACT_WHATSAPP || '917303733735',
@@ -145,7 +145,7 @@ const INDUSTRIES = [
             'Direct WhatsApp "Inquire on This Unit" button',
             'Downloadable floor plan & brochure triggers',
             'Location highlights & connectivity breakdown',
-            'Broker credential & RERA registration badges'
+            'Principal bio & regulatory disclosure badges'
         ],
         mobileConsiderations: 'Fast responsive image galleries that don\'t drain mobile data, sticky bottom call/WhatsApp bar for one-thumb inquiries on 4G networks.',
         seoConsiderations: 'Locality-specific keyword structure (e.g., "3 BHK luxury apartments Golf Course Extension Gurugram", "commercial office space Noida Sector 62").',
@@ -308,7 +308,7 @@ const PORTFOLIO = [
         deliverables: [
             'Property catalog & floor plan viewer',
             'Direct broker WhatsApp routing',
-            'RERA compliance display structure',
+            'Structured compliance disclosure layout',
             'Localized neighborhood connectivity map',
             'RealEstateAgent Schema integration'
         ],

@@ -633,7 +633,7 @@ function renderClassicExperience(currentPath = "/") {
                                     </div>
                                     <div class="p-2 bg-[#FFFFFF] border border-[rgba(41,37,36,0.15)]">
                                         <div class="text-[9px] text-[#78716C] uppercase">Compliance</div>
-                                        <div class="font-bold text-[#1C1917]">RERA Structure</div>
+                                        <div class="font-bold text-[#1C1917]">Compliance Layout</div>
                                     </div>
                                     <div class="p-2 bg-[#FFFFFF] border border-[rgba(41,37,36,0.15)]">
                                         <div class="text-[9px] text-[#78716C] uppercase">Lead Route</div>
@@ -1519,7 +1519,7 @@ function renderClassicExperience(currentPath = "/") {
                     // Toggle current
                     btn.setAttribute('aria-expanded', !isExpanded);
                     if (panel) panel.classList.toggle('hidden', isExpanded);
-                    if (icon) icon.textContent = isExpanded ? '+' : '&minus;';
+                    if (icon) icon.textContent = isExpanded ? '+' : '\u2212';
                 });
             });
         };
@@ -1553,7 +1553,9 @@ function renderClassicExperience(currentPath = "/") {
     const styles = `
         html[data-experience="classic"] {
             --color-bg: #FAF8F5;
+            --color-bg-rgb: 250 248 245;
             --color-surface: #FFFFFF;
+            --color-surface-rgb: 255 255 255;
             --color-card: #F4EFE6;
             --color-card-hover: #ECE5D8;
             --color-border: rgba(41, 37, 36, 0.14);
@@ -1567,6 +1569,7 @@ function renderClassicExperience(currentPath = "/") {
             --color-btn-hover: #44403C;
             --color-nav-glass: rgba(250, 248, 245, 0.96);
             --color-accent: #1C1917;
+            --color-accent-rgb: 28 25 23;
             --color-accent-light: #57534E;
         }
 
