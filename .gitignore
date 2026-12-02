@@ -1,5 +1,8 @@
 .env
 node_modules/
+.next/
+next-env.d.ts
+tsconfig.tsbuildinfo
 backup.js
 *.patch
 *_diffs.txt
