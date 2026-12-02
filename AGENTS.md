@@ -1,52 +1,45 @@
 # VELORA DIGITAL — AGENT GUIDELINES
 
 ## Project Overview & Architecture
-Velora Digital is a premium, boutique web design and local SEO studio serving high-trust commercial clients (clinics, real estate advisory firms, culinary brands, and professional services).
-- **Stack:** Node.js, Express, SSR HTML templates, Tailwind CSS, Vanilla JavaScript.
-- **Dependencies:** Strict ₹0 library/license cost, zero runtime UI frameworks (no React, no Next.js, no Vue, no GSAP, no Lenis).
-- **Core Principle:** Transition fidelity, structural elegance, and commercial credibility over flashy, ungrounded animations.
+Velora Digital is a boutique web design and local SEO studio serving high-trust commercial clients (clinics, real estate advisory firms, culinary brands, and professional services).
+- **Stack:** Next.js 16 (App Router, `proxy.ts`), React 19, TypeScript, Tailwind CSS 3.4.19, `next/font/local`, React Bits, GSAP (Core, ScrollTrigger, SplitText where justified), Lenis, and Resend.
+- **Deployment Target:** Single-instance Render Web Service (`npm run build && npm start`) on Node.js 24.x.
+- **Core Principle:** Commercial clarity, intentional visual composition, photography-led storytelling, and disciplined motion over flashy, ungrounded effects.
 
 ---
 
 ## 1. Design Authority Order
 Always resolve implementation conflicts using this strict hierarchy:
-1. **Existing approved Velora design direction**
-2. **Existing frozen design decisions** (Hero, Header, Services, Selected Work, Before/After, Standard, Process, Pricing, Review, FAQ, Final CTA, Footer, Theme System)
-3. **Accessibility and functional requirements** (WCAG 2.1 AA, keyboard navigability, touch sizing)
+1. **Approved Velora Rebuild Implementation Plan & Visual Freeze Gates**
+2. **Existing frozen experience milestones**
+3. **Accessibility and functional requirements** (WCAG 2.1 AA, keyboard navigability, 44×44px touch targets)
 4. **Vercel Web Interface Guidelines** (Quality-control layer for interactions, layout, and motion)
 5. **Personal aesthetic preference**
 
 ---
 
-## 2. Velora Visual Rules
-- **Aesthetic:** Architectural, restrained, editorial, and commercially credible.
+## 2. Velora Visual & Honesty Rules
+- **Aesthetic:** Contemporary, art-directed, photography-led, and commercially credible. Each of the six experiences (`04 Modern` default, `01 Architect`, `02 Classic`, `03 Editorial`, `05 Atelier`, `06 Noir`) must remain structurally distinct even in grayscale.
+- **Plain Commercial Language:** Avoid design-school jargon; communicate clear buyer outcomes.
 - **Prohibited Tropes:**
-  - No generic SaaS dashboard cards, pill badges, or floating metric widgets.
-  - No Web3/crypto aesthetics, neon glows, particle fields, or matrix/glitch text scrambles.
-  - No gaming/Awwwards tropes (custom lagging cursors, magnetic buttons, 3D tilt, or scroll-jacking).
-  - No architectural cosplay (fake CAD scanning lasers or faux HUD interfaces).
-  - No fake testimonials, fabricated metric counters, or invented client logos.
-- **Honesty:** Maintain clear concept disclosures ("Signature Design Concept") for editorial showcase projects.
-- **Themes:** Respect the three semantic palettes (Onyx/Champagne, Obsidian/Titanium, Midnight/Cobalt). Never hardcode theme colors in utility classes.
+  - No generic SaaS dashboard cards, floating metric widgets, or stacked `backdrop-filter` chrome collisions.
+  - No `70vw` animated `filter: blur(...)` background blobs or infinite decorative animation loops.
+  - No fake testimonials, fabricated metric counters, invented client logos, or RERA/medical claims.
+- **Honesty:** Maintain explicit conceptual demonstration labels on showcase projects (*Aurora Clinic*, *Aarav Properties*, *The Spice Room*).
 
 ---
 
-## 3. Motion & Interaction Rules
-- **CSS First:** Prefer native CSS transitions and keyframes. Use JavaScript (`requestAnimationFrame`) only when stateful numerical interpolation is required.
-- **Compositor-Friendly:** Animate exclusively `transform` and `opacity`. Strictly avoid animating `height`, `width`, `margin`, `padding`, `top`, or `left`.
-- **Never `transition: all`:** Explicitly declare targeted properties (e.g., `transition: opacity 0.22s, transform 0.22s`).
-- **No Unthrottled Scroll Listeners:** Use native `IntersectionObserver` with discrete thresholds. Never bind heavy logic to `window.onscroll`.
-- **Interruptibility:** All interactive animations must cancel immediately upon user input (pointer, touch, keyboard). User agency always takes precedence.
-- **SVG Transforms:** Apply CSS animations to `<g>` wrappers and set `transform-box: fill-box; transform-origin: center;` to ensure cross-browser consistency (Safari/Chrome).
-- **Performance & Memory:** Avoid persistent `will-change` on static elements. Never introduce continuous animation loops.
+## 3. Motion, GSAP & Lenis Rules
+- **Immediate Hero First Paint:** Hero `<h1>`, subcopy, primary CTA, and critical hero media must render visible (`opacity: 1`) in SSR HTML — never hidden until JS hydration or `IntersectionObserver`.
+- **Property Priority:** Prefer `transform` and `opacity` first, SVG `stroke-dashoffset` second, and `clip-path` only where profiling confirms smooth frame times. Strictly avoid animating layout properties (`height`, `width`, `margin`, `padding`, `top`, `left`) or using `transition: all`.
+- **Single-Loop Lifecycle:** Maintain at most one root `Lenis` instance synced with `gsap.ticker` (and disabled when `prefers-reduced-motion: reduce` is active).
+- **Strict Cleanup:** Scope every experience's GSAP animations inside `gsap.context()` and call `ctx.revert()` on unmount/switch so rapid switching and React StrictMode never leak listeners or ScrollTriggers.
+- **No Scroll-Jacking:** Scroll choreography must remain responsive, reversible, and accessible.
 
 ---
 
-## 4. Accessibility & Quality Rules (Vercel Guidelines)
-- **Keyboard Operable:** All interactive flows must be fully keyboard navigable with logical tab ordering and visible focus rings (`:focus-visible`).
-- **No Focus Leakage:** Hidden or closed drawers/modals must apply `visibility: hidden`, `pointer-events: none`, or `inert` to prevent offscreen keyboard focus.
-- **Focus Management:** Modals and drawers must support `Escape` to close and return focus to the triggering element.
-- **Reduced Motion:** Honor `prefers-reduced-motion: reduce`. Collapse animation durations to `0.01ms` and render final states immediately. Animations must never carry essential business information.
-- **Touch Ergonomics:** Maintain minimum 44x44px touch targets on mobile controls and apply `touch-action: manipulation` where needed to avoid double-tap delays.
-- **Tabular Numerics:** Numerical comparisons and animated figures must use `font-variant-numeric: tabular-nums` to prevent horizontal jitter.
-- **Screen Reader Decency:** Never spam `aria-live` regions on intermediate animation frames. Update accessible representations only on final settled values.
+## 4. Accessibility & Security Rules
+- **Keyboard Operable & Focus Management:** Full keyboard navigation with `:focus-visible`, `inert` + `aria-hidden="true"` on closed drawers, `Escape` to close, and focus restoration.
+- **Reduced Motion:** Honor `prefers-reduced-motion: reduce` by disabling `Lenis`, bypassing `SplitText`/scroll scrubs, and settling transitions cleanly.
+- **Touch Ergonomics & Numerics:** Minimum 44×44px touch targets on mobile controls and `font-variant-numeric: tabular-nums` on prices/counters.
+- **API & Input Security:** Enforce bounded `10 KB` streaming body limits, strict server-side schema validation, `CF-Connecting-IP` trusted proxy handling, bounded sliding-window rate limits, concurrency-safe `409` duplicate suppression without storing raw PII, and server-only `Resend` secrets.
